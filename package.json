@@ -33,6 +33,8 @@
     },
     "type": "module",
     "dependencies": {
-        "prettier-plugin-tailwindcss": "^0.6.6"
+        "@timephy/tui-icons-svelte": "^1.11.8",
+        "prettier-plugin-tailwindcss": "^0.6.6",
+        "svelte-awesome": "^3.3.5"
     }
 }
