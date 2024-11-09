@@ -1,0 +1,8 @@
+User-agent: *
+
+# static
+Disallow: /manifest.json
+Disallow: /.well-known
+
+# sitemap
+Sitemap: https://saloncreativbz.it/sitemap.txt
