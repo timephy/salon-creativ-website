@@ -21,3 +21,4 @@
 - [ ] Logo iwo oben?
 - [ ] Longer title?
 - [ ] Replace NavBar logo image with SVG
+- [ ] Image SEO for gallery images

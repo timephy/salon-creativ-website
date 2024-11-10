@@ -71,7 +71,7 @@
     } as const
 
     const EMAIL = "salon.creativinfo@gmail.com"
-    const TEL_1 = "+39 3716512129"
+    const TEL_1 = "+39 371 6512129"
     const TEL_2 = "0472 855029"
 </script>
 
