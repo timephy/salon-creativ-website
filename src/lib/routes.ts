@@ -28,13 +28,17 @@ export const routes = {
 
 export function detectRoute(page: Page): keyof typeof routes {
     const pathname = page.url.pathname.replace(base, "")
-    console.log(`detectRoute("${pathname}")`)
 
-    for (const [route, langToPath] of Object.entries(routes)) {
-        const routePaths = Object.values(langToPath) as string[]
-        if (routePaths.includes(pathname)) return route as keyof typeof routes
-    }
+    const result = (() => {
+        for (const [route, langToPath] of Object.entries(routes)) {
+            const routePaths = Object.values(langToPath) as string[]
+            if (routePaths.includes(pathname)) return route as keyof typeof routes
+        }
 
-    // fallback
-    return "home"
+        // fallback
+        return "home"
+    })()
+
+    console.log(`detectRoute("${pathname}") -> "${result}"`)
+    return result
 }

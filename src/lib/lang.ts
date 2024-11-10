@@ -1,3 +1,5 @@
+import { base } from "$app/paths"
+
 export type Lang = "de" | "it" | "en"
 
 /**
@@ -6,13 +8,17 @@ export type Lang = "de" | "it" | "en"
  * Argument can be either a `Page` or a `Request` event object.
  */
 export function detectLang(page: { url: URL }): Lang {
-    const pathname = page.url.pathname
-    console.log(`detectLang("${pathname}")`)
+    const pathname = page.url.pathname.replace(base, "")
 
-    if (pathname === "/de" || pathname.startsWith("/de/")) return "de"
-    if (pathname === "/it" || pathname.startsWith("/it/")) return "it"
-    if (pathname === "/en" || pathname.startsWith("/en/")) return "en"
+    const result = (() => {
+        if (pathname === "/de" || pathname.startsWith("/de/")) return "de"
+        if (pathname === "/it" || pathname.startsWith("/it/")) return "it"
+        if (pathname === "/en" || pathname.startsWith("/en/")) return "en"
 
-    // fallback
-    return "de"
+        // fallback
+        return "de"
+    })()
+
+    console.log(`detectLang("${pathname}") -> "${result}"`)
+    return result
 }
