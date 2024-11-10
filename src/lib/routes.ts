@@ -7,31 +7,31 @@ export type Route = InferRoutes<LayoutRouteId>
 
 export const routes = {
     home: {
-        de: "/",
-        it: "/it",
-        en: "/en",
+        de: `/`,
+        it: `/it`,
+        en: `/en`,
     } satisfies Record<Lang, Route>,
 
     story: {
-        de: "/de/geschichte",
-        it: "/it/storia",
-        en: "/en/story",
+        de: `/de/geschichte`,
+        it: `/it/storia`,
+        en: `/en/story`,
     } satisfies Record<Lang, Route>,
 
     gallery: {
-        de: "/de/galerie",
-        it: "/it/galeria",
-        en: "/en/gallery",
+        de: `/de/galerie`,
+        it: `/it/galeria`,
+        en: `/en/gallery`,
     } satisfies Record<Lang, Route>,
 }
 
 export function detectRoute(page: Page): keyof typeof routes {
-    const path = page.url.pathname
+    const pathname = page.url.pathname
+    console.log(`detectRoute("${pathname}")`)
 
     for (const [route, langToPath] of Object.entries(routes)) {
-        console.log(route, langToPath)
         const routePaths = Object.values(langToPath) as string[]
-        if (routePaths.includes(path)) return route as keyof typeof routes
+        if (routePaths.includes(pathname)) return route as keyof typeof routes
     }
 
     // fallback

@@ -13,10 +13,13 @@ const config = {
         // See https://kit.svelte.dev/docs/adapters for more information about adapters.
         adapter: adapter({
             strict: true,
-            // fallback: "index.html",
+            fallback: "404.html",
             pages: "build",
             precompress: true,
         }),
+        paths: {
+            base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
+        },
     },
 
     // TODO: not yet possible as `svelte-awesome` is still using the old syntax

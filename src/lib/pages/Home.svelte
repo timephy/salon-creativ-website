@@ -122,6 +122,8 @@
 </script>
 
 <script lang="ts">
+    import { base } from "$app/paths"
+
     import { page } from "$app/stores"
     import { detectLang, routes } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
@@ -154,9 +156,9 @@
             <div class="stack mx-auto max-w-xl items-center">
                 <h1 class="text-center">{content.philosophy.title}</h1>
                 <p>{content.philosophy.content}</p>
-                <ButtonLink href={routes.story[LANG]}>{content.philosophy.history_button}</ButtonLink>
+                <ButtonLink href="{base}{routes.story[LANG]}">{content.philosophy.history_button}</ButtonLink>
             </div>
-            <img class="w-96" src="/images/our-philisophy.jpeg" alt="" />
+            <img class="w-96" src="{base}/images/our-philisophy.jpeg" alt="" />
         </div>
     </div>
 </div>
@@ -175,8 +177,8 @@
             <div
                 class="flex h-48 items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden"
             >
-                <img src="/images/biosthetique+eifelturm.jpg" alt="" class="h-full" />
-                <img src="/images/biosthetique_2.png" alt="" class="h-full" />
+                <img src="{base}/images/biosthetique+eifelturm.jpg" alt="" class="h-full" />
+                <img src="{base}/images/biosthetique_2.png" alt="" class="h-full" />
             </div>
         </div>
         <div class="two-cols items-center">
@@ -186,8 +188,8 @@
                 <p>{content.products.section_2.content}</p>
             </div>
             <div class="flex h-48 items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
-                <img src="/images/naturalmente.png" alt="" class="h-full" />
-                <img src="/images/naturalmente_2.jpg" alt="" class="h-full" />
+                <img src="{base}/images/naturalmente.png" alt="" class="h-full" />
+                <img src="{base}/images/naturalmente_2.jpg" alt="" class="h-full" />
             </div>
         </div>
     </div>
@@ -199,29 +201,29 @@
         <h1 class="text-center">{content.services.title}</h1>
         <div class="grid grid-cols-2 gap-4 gap-y-8 lg:grid-cols-4">
             <div class="stack !gap-4">
-                <img src="/images/services_haircut.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <img src="{base}/images/services_haircut.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.haircut}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="/images/services_coloration.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <img src="{base}/images/services_coloration.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.coloration}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="/images/services_styling.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <img src="{base}/images/services_styling.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.styling}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="/images/services_makeup.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <img src="{base}/images/services_makeup.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.makeup}</h3>
             </div>
         </div>
         <div class="three-cols items-center justify-center lg:justify-normal">
-            <img src="/images/wedding_1.jpeg" alt="" class="" />
+            <img src="{base}/images/wedding_1.jpeg" alt="" class="" />
             <div class="stack">
                 <h2 class="text-center">{content.services.weddings.title}</h2>
                 <p>{content.services.weddings.content}</p>
             </div>
-            <img src="/images/wedding_2.jpeg" alt="" class="" />
+            <img src="{base}/images/wedding_2.jpeg" alt="" class="" />
         </div>
     </div>
 </div>

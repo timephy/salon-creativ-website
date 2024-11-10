@@ -31,6 +31,8 @@
 </script>
 
 <script lang="ts">
+    import { base } from "$app/paths"
+
     import { page } from "$app/stores"
     import { detectLang, routes } from "$lib"
     import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
@@ -58,7 +60,7 @@
                 <h1 class="text-center">{content.subtitle}</h1>
                 <p>{content.content_1}</p>
             </div>
-            <img src="/images/story_1.jpeg" alt="" class="w-96" />
+            <img src="{base}/images/story_1.jpeg" alt="" class="w-96" />
         </div>
     </div>
 </div>
@@ -71,8 +73,8 @@
                 <p>{content.content_2}</p>
             </div>
             <div class="flex gap-6 lg:order-first">
-                <img src="/images/story_2.jpeg" alt="" class="h-64" />
-                <img src="/images/story_3.jpeg" alt="" class="h-64" />
+                <img src="{base}/images/story_2.jpeg" alt="" class="h-64" />
+                <img src="{base}/images/story_3.jpeg" alt="" class="h-64" />
             </div>
         </div>
     </div>

@@ -19,6 +19,8 @@
 </script>
 
 <script lang="ts">
+    import { base } from "$app/paths"
+
     import { page } from "$app/stores"
     import { detectLang } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
@@ -32,5 +34,5 @@
         <h1>{content.title}</h1>
         <p class="text-xl">{content.subtitle}</p>
     </div>
-    <ButtonLink href="/">{content.home}</ButtonLink>
+    <ButtonLink href="{base}/">{content.home}</ButtonLink>
 </div>
