@@ -88,3 +88,16 @@ iframe {
         @apply grid grid-cols-1 gap-16 lg:grid-cols-3;
     }
 }
+
+.scrollbar-hide {
+    /* IE and Edge */
+    -ms-overflow-style: none;
+
+    /* Firefox */
+    scrollbar-width: none;
+
+    /* Safari and Chrome */
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}

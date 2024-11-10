@@ -38,6 +38,7 @@
                         "Ob zur Hochzeit oder anderen Anlässen - gerne werden wir ein Teil deines besonderen Tages. Abgestimmt auf deine individuellen Wünsche, unterstreichen wir deine natürliche Schönheit. Ob mit einem außergewöhnlich schönen Make-up, einer Hochsteckfrisur oder leichten Wellen, bieten wir dir ein Rundum-Paket an.\n\nAls mobiler Friseur & Make-up Artist kommen wir auch zu dir nach Hause oder ins Hotel für deinen ganz privaten Wellnessmoment.",
                 },
             },
+            gallery_button: "Zur Galerie",
         },
         it: {
             TITLE: "Capelli e Trucco",
@@ -77,6 +78,7 @@
                         "Sia per matrimoni che per altre occasioni - saremo felici di far parte del tuo giorno speciale. Sulla base dei tuoi desideri personali, sottolineeremo la tua bellezza naturale. Che tu preferisci un trucco straordinariamente bello, un'acconciatura raccolta o onde leggere, ti offriamo un pacchetto completo.\n\nCome parrucchiere e truccatore mobile, possiamo venire anche a casa tua o in hotel per il tuo momento di benessere privato.",
                 },
             },
+            gallery_button: "Alla Galleria",
         },
 
         en: {
@@ -117,6 +119,7 @@
                         "Whether it's for a wedding or other special occasions - we are delighted to be a part of your special day. Tailored to your individual wishes, we accentuate your natural beauty. Whether with an exceptionally beautiful makeup, a bun, or soft waves, we offer you an all-inclusive package.\n\nAs a mobile hairdresser & makeup artist, we can also come to your home or hotel for your very own private wellness moment.",
                 },
             },
+            gallery_button: "To the gallery",
         },
     }
 </script>
@@ -128,6 +131,7 @@
     import ButtonLink from "$lib/components/ButtonLink.svelte"
     import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
     import Seo from "$lib/elements/Seo.svelte"
+    import { galleryImages } from "./Gallery.svelte"
 
     const LANG = $derived(detectLang($page))
     const content = $derived(CONTENT[LANG])
@@ -227,6 +231,13 @@
     </div>
 </div>
 
-<div class="bg-darkgray">
-    <div class="section">TODO: Gallerie</div>
+<div class="stack items-center bg-cream py-16">
+    <div class="scrollbar-hide flex h-72 items-center gap-6 overflow-x-scroll overscroll-x-contain px-6">
+        {#each Object.values(galleryImages) as src}
+            <img {src} alt="" class="max-h-full" />
+        {/each}
+    </div>
+    <ButtonLink href="{base}{routes.gallery[LANG]}">{content.gallery_button}</ButtonLink>
 </div>
+
+<div class="section bg-white"></div>
