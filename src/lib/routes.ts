@@ -1,3 +1,4 @@
+import { base } from "$app/paths"
 import type { Lang } from "$lib"
 import type { LayoutRouteId } from "../routes/$types"
 import type { Page } from "@sveltejs/kit"
@@ -26,7 +27,7 @@ export const routes = {
 }
 
 export function detectRoute(page: Page): keyof typeof routes {
-    const pathname = page.url.pathname
+    const pathname = page.url.pathname.replace(base, "")
     console.log(`detectRoute("${pathname}")`)
 
     for (const [route, langToPath] of Object.entries(routes)) {

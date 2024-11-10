@@ -138,7 +138,7 @@
 <Seo pageName={content.TITLE} description={content.philosophy.content} />
 
 <!-- MARK: Cover -->
-<div class="h-[60vh] bg-cover" style:background-image="url(/images/cover.jpeg)">
+<div class="h-[60vh] bg-cover" style:background-image="url({base}/images/cover.jpeg)">
     <div class="section flex h-full flex-col justify-center">
         <div class="flex h-full w-full max-w-7xl flex-col justify-center">
             <div class="flex flex-col gap-3 text-white">
