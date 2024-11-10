@@ -72,7 +72,7 @@
             <div class="stack mx-auto max-w-xl">
                 <p>{content.content_2}</p>
             </div>
-            <div class="flex gap-6 lg:order-first">
+            <div class="flex justify-center gap-6 overflow-hidden lg:order-first">
                 <img src="{base}/images/story_2.jpeg" alt="" class="h-64" />
                 <img src="{base}/images/story_3.jpeg" alt="" class="h-64" />
             </div>
