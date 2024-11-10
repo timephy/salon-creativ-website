@@ -123,7 +123,6 @@
 
 <script lang="ts">
     import { base } from "$app/paths"
-
     import { page } from "$app/stores"
     import { detectLang, routes } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
