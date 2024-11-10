@@ -5,7 +5,6 @@ export default {
         extend: {
             colors: {
                 cream: "rgb(234,232,227)",
-                darkgray: "rgb(90,90,90)",
             },
         },
     },

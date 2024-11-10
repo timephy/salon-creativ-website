@@ -10,11 +10,14 @@
 - [x] robots.txt / sitemap.txt
 - [x] gzip + co
 - [x] Font
-- [ ] Gallery
-- [ ] Image optimizations
+- [x] Gallery
+- [x] HTML bg-cream
+- [x] Font changes after load
+
 - [ ] Mobile Layout + Desktop Text Width
+- [ ] Image optimizations
 
 - [ ] Animations?
-
 - [ ] Logo iwo oben?
 - [ ] Longer title?
+- [ ] Replace NavBar logo image with SVG

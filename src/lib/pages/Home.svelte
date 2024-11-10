@@ -231,13 +231,13 @@
     </div>
 </div>
 
-<div class="stack items-center bg-cream py-16">
-    <div class="scrollbar-hide flex h-72 items-center gap-6 overflow-x-scroll overscroll-x-contain px-6">
+<div class="stack items-center overflow-hidden bg-neutral-100 py-16">
+    <div
+        class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-6 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
+    >
         {#each Object.values(galleryImages) as src}
-            <img {src} alt="" class="max-h-full" />
+            <img {src} alt="" class="max-h-full max-w-full snap-center" />
         {/each}
     </div>
     <ButtonLink href="{base}{routes.gallery[LANG]}">{content.gallery_button}</ButtonLink>
 </div>
-
-<div class="section bg-white"></div>
