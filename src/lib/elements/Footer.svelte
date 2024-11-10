@@ -118,7 +118,7 @@
         <div class="h-2"></div>
         <iframe
             src={mapSrc}
-            class="h-[200px] w-[300px] max-w-full"
+            class="h-[200px] w-[300px] max-w-full bg-neutral-300"
             allowfullscreen={false}
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
