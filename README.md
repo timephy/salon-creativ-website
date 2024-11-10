@@ -16,6 +16,7 @@
 
 - [ ] Mobile Layout + Desktop Text Width
 - [ ] Image optimizations
+- [ ] Makeup oder Make-up (website+insta+co consistently)
 
 - [ ] Animations?
 - [ ] Logo iwo oben?
