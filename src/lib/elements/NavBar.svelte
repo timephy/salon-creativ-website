@@ -13,15 +13,17 @@
     const ROUTE = $derived(detectRoute($page))
 </script>
 
-<div class="flex h-16 items-center justify-between gap-8 bg-cream px-8 md:px-16 {CLASS}">
+<div
+    class="flex h-16 items-center justify-between gap-8 border-b-[0.5px] border-neutral-300 bg-cream/75 px-8 backdrop-blur-md md:px-16 {CLASS}"
+>
     <div class="flex shrink-0 items-center">
         <a href="{base}{routes['home'][LANG]}" aria-label="Home">
-            <img src="{base}/images/logo.png" alt="" class="h-10 object-contain" />
+            <img src="{base}/images/logo.png" alt="" class="h-9 object-contain md:h-10" />
         </a>
     </div>
-    <div class="flex justify-end gap-6 text-sm">
+    <div class="flex justify-end gap-1 text-sm md:gap-2">
         {#snippet lang(lang: Lang)}
-            <a href="{base}{routes[ROUTE][lang]}" class="underline-offset-8 {LANG === lang ? 'underline' : ''}">
+            <a href="{base}{routes[ROUTE][lang]}" class="p-2 underline-offset-8 {LANG === lang ? 'underline' : ''}">
                 {lang.toUpperCase()}
             </a>
         {/snippet}
