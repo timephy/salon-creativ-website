@@ -70,13 +70,14 @@
         },
     } as const
 
-    const EMAIL = "salon.creativinfo@gmail.com"
-    const TEL_1 = "+39 371 6512129"
-    const TEL_2 = "0472 855029"
+    export const EMAIL = "salon.creativinfo@gmail.com"
+    export const TEL_1 = "+39 371 6512129"
+    export const TEL_2 = "0472 855029"
 </script>
 
 <script lang="ts">
     import { page } from "$app/stores"
+    import LogoFull from "$lib/components/LogoFull.svelte"
 
     import { detectLang } from "$lib/lang"
 
@@ -88,8 +89,8 @@
     const content = $derived(CONTENT[LANG])
 </script>
 
-<div class="bg-cream">
-    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-16 px-8 py-24 md:px-16 lg:grid-cols-3 lg:gap-4">
+<div id="Footer" class="bg-cream">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-16 px-8 py-24 md:grid-cols-3 md:gap-12 md:px-16">
         {@render location(
             content.seis,
             // "https://maps.app.goo.gl/zGq1r38PGALVQsEF9",
@@ -101,8 +102,16 @@
             // "https://maps.app.goo.gl/hwktjTSk6gb5J6Gs9",
             "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2738.5754974245406!2d11.569726713498099!3d46.65489797099793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47780edae67b56fd%3A0xa9c0575aeac59f6d!2sSalon%20Creativ!5e0!3m2!1sen!2sit!4v1731076358146!5m2!1sen!2sit",
         )}
+        <div class="md:hidden">{@render note()}</div>
     </div>
 </div>
+
+{#snippet note(CLASS?: string)}
+    <div class="col {CLASS}">
+        <LogoFull class="mb-1 h-20 fill-black md:h-24" />
+        <p class="text-xs">Copyright © {new Date().getFullYear()} Salon CreAtiv</p>
+    </div>
+{/snippet}
 
 {#snippet location(location: Location, mapSrc: string)}
     <div class="col">
@@ -129,7 +138,7 @@
 
 {#snippet contact(contact: Contact)}
     <!-- NOTE: reorder for mobile -->
-    <div class="col order-first lg:order-none">
+    <div class="col order-first md:order-none">
         <h2>{contact.title}</h2>
         <div class="flex flex-col">
             <a href="tel:{TEL_1.replaceAll(' ', '')}">{TEL_1}</a>
@@ -144,6 +153,9 @@
             <a href="https://www.facebook.com/SalonCreativVerdings" class="p-1">
                 <Icon data={facebook} class="size-5" />
             </a>
+        </div>
+        <div class="hidden pt-28 md:block">
+            {@render note()}
         </div>
     </div>
 {/snippet}

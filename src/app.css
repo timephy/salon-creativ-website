@@ -78,6 +78,9 @@ iframe {
     .section {
         @apply mx-auto w-full max-w-7xl px-8 py-16 md:px-16;
     }
+    .article {
+        @apply text-justify;
+    }
     .stack {
         @apply flex flex-col justify-center gap-8;
     }

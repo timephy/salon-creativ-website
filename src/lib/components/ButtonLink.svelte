@@ -6,13 +6,15 @@
     const {
         href,
         children,
+        class: CLASS,
     }: {
         href: string
         children: Snippet
+        class?: string
     } = $props()
 </script>
 
-<a {href} class="btn-transparent flex items-center gap-2">
+<a {href} class="flex items-center gap-2 {CLASS}">
     {@render children()}
     <Icon data={chevron_right} class="pt-0.5" />
 </a>

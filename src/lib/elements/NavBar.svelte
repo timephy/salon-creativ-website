@@ -2,6 +2,7 @@
     import { base } from "$app/paths"
     import { page } from "$app/stores"
     import { detectLang, detectRoute, routes, type Lang } from "$lib"
+    import LogoText from "$lib/components/LogoText.svelte"
 
     const {
         class: CLASS,
@@ -14,11 +15,11 @@
 </script>
 
 <div
-    class="flex h-16 items-center justify-between gap-8 border-b-[0.5px] border-neutral-300 bg-cream/75 px-8 backdrop-blur-md md:px-16 {CLASS}"
+    class="z-50 flex h-16 items-center justify-between gap-8 border-b-[0.5px] border-neutral-300 bg-cream/75 px-8 backdrop-blur-md md:px-16 {CLASS}"
 >
     <div class="flex shrink-0 items-center">
         <a href="{base}{routes['home'][LANG]}" aria-label="Home">
-            <img src="{base}/images/logo.png" alt="" class="h-9 object-contain md:h-10" />
+            <LogoText class="h-9 fill-black md:h-10" />
         </a>
     </div>
     <div class="flex justify-end gap-1 text-sm md:gap-2">

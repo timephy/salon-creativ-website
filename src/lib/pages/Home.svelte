@@ -1,8 +1,8 @@
 <script lang="ts" module>
     const CONTENT = {
         de: {
-            TITLE: "Hair and Make-up",
-            slogan: "Gesundes Haar ist schönes Haar",
+            TITLE: "Hair and Makeup in Südtirol",
+            slogan: "Dein Haar und Makeup Salon in Südtirol",
             philosophy: {
                 title: "Unsere Philosophie",
                 content:
@@ -30,19 +30,20 @@
                     haircut: "HAIRCUT",
                     coloration: "COLORATION",
                     styling: "STYLING",
-                    makeup: "MAKE-UP",
+                    makeup: "MAKEUP",
                 },
                 weddings: {
                     title: "Hochzeiten",
                     content:
-                        "Ob zur Hochzeit oder anderen Anlässen - gerne werden wir ein Teil deines besonderen Tages. Abgestimmt auf deine individuellen Wünsche, unterstreichen wir deine natürliche Schönheit. Ob mit einem außergewöhnlich schönen Make-up, einer Hochsteckfrisur oder leichten Wellen, bieten wir dir ein Rundum-Paket an.\n\nAls mobiler Friseur & Make-up Artist kommen wir auch zu dir nach Hause oder ins Hotel für deinen ganz privaten Wellnessmoment.",
+                        "Ob zur Hochzeit oder anderen Anlässen, gerne werden wir ein Teil deines besonderen Tages. Abgestimmt auf deine individuellen Wünsche, unterstreichen wir deine natürliche Schönheit. Ob mit einem außergewöhnlich schönen Makeup, einer Hochsteckfrisur oder leichten Wellen, bieten wir dir ein Rundum-Paket an.\n\nAls mobiler Friseur & Makeup Artist kommen wir auch zu dir nach Hause oder ins Hotel für deinen ganz privaten Wellnessmoment.",
                 },
             },
             gallery_button: "Zur Galerie",
+            contact_us: "Kontaktiere uns",
         },
         it: {
-            TITLE: "Capelli e Trucco",
-            slogan: "Capelli sani sono capelli belli",
+            TITLE: "Capelli e Trucco in Alto Adige",
+            slogan: "Il tuo salone di capelli e trucco in Alto Adige",
             philosophy: {
                 title: "Nostra Filosofia",
                 content:
@@ -70,20 +71,20 @@
                     haircut: "HAIRCUT",
                     coloration: "COLORATION",
                     styling: "STYLING",
-                    makeup: "MAKE-UP",
+                    makeup: "MAKEUP",
                 },
                 weddings: {
                     title: "Matrimoni",
                     content:
-                        "Sia per matrimoni che per altre occasioni - saremo felici di far parte del tuo giorno speciale. Sulla base dei tuoi desideri personali, sottolineeremo la tua bellezza naturale. Che tu preferisci un trucco straordinariamente bello, un'acconciatura raccolta o onde leggere, ti offriamo un pacchetto completo.\n\nCome parrucchiere e truccatore mobile, possiamo venire anche a casa tua o in hotel per il tuo momento di benessere privato.",
+                        "Sia per matrimoni che per altre occasioni, saremo felici di far parte del tuo giorno speciale. Sulla base dei tuoi desideri personali, sottolineeremo la tua bellezza naturale. Che tu preferisci un trucco straordinariamente bello, un'acconciatura raccolta o onde leggere, ti offriamo un pacchetto completo.\n\nCome parrucchiere e truccatore mobile, possiamo venire anche a casa tua o in hotel per il tuo momento di benessere privato.",
                 },
             },
             gallery_button: "Alla Galleria",
+            contact_us: "Contattaci",
         },
-
         en: {
-            TITLE: "Hair and Make-up",
-            slogan: "Healthy hair is beautiful hair",
+            TITLE: "Hair and Makeup in South Tyrol",
+            slogan: "Your hair and makeup salon in South Tyrol",
             philosophy: {
                 title: "Our Philosophy",
                 content:
@@ -111,15 +112,16 @@
                     haircut: "HAIRCUT",
                     coloration: "COLORATION",
                     styling: "STYLING",
-                    makeup: "MAKE-UP",
+                    makeup: "MAKEUP",
                 },
                 weddings: {
                     title: "Weddings",
                     content:
-                        "Whether it's for a wedding or other special occasions - we are delighted to be a part of your special day. Tailored to your individual wishes, we accentuate your natural beauty. Whether with an exceptionally beautiful makeup, a bun, or soft waves, we offer you an all-inclusive package.\n\nAs a mobile hairdresser & makeup artist, we can also come to your home or hotel for your very own private wellness moment.",
+                        "Whether it's for a wedding or other special occasions, we are delighted to be a part of your special day. Tailored to your individual wishes, we accentuate your natural beauty. Whether with an exceptionally beautiful makeup, a bun, or soft waves, we offer you an all-inclusive package.\n\nAs a mobile hairdresser & makeup artist, we can also come to your home or hotel for your very own private wellness moment.",
                 },
             },
             gallery_button: "To the gallery",
+            contact_us: "Contact us",
         },
     }
 </script>
@@ -129,7 +131,9 @@
     import { page } from "$app/stores"
     import { detectLang, routes } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
+    import LogoText from "$lib/components/LogoText.svelte"
     import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
+    import { TEL_1 } from "$lib/elements/Footer.svelte"
     import Seo from "$lib/elements/Seo.svelte"
     import { galleryImages } from "./Gallery.svelte"
 
@@ -141,59 +145,35 @@
 <Seo pageName={content.TITLE} description={content.philosophy.content} />
 
 <!-- MARK: Cover -->
-<div class="h-[60vh] bg-neutral-800 bg-cover" style:background-image="url({base}/images/cover.jpeg)">
+<div class="h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover" style:background-image="url({base}/images/cover.jpeg)">
     <div class="section flex h-full flex-col justify-center">
         <div class="flex h-full w-full max-w-7xl flex-col justify-center">
-            <div class="flex flex-col gap-3 text-white">
-                <h1>Salon CreAtiv</h1>
+            <div class="flex flex-col items-start gap-3 text-white">
+                <LogoText class="mb-1 h-14 fill-white md:h-20" />
                 <h3>{content.slogan}</h3>
+                <ButtonLink
+                    href="tel:{TEL_1.replaceAll(' ', '')}"
+                    class="rounded-full bg-white/80 px-4 py-2 text-black backdrop-blur-md hover:bg-neutral-200 active:bg-neutral-400"
+                >
+                    {content.contact_us}
+                </ButtonLink>
             </div>
         </div>
     </div>
 </div>
 
 <!-- MARK: Philosophy -->
-<div class="bg-white">
+<div class="bg-cream">
     <div class="section">
         <div class="two-cols w-full max-w-7xl place-items-center">
             <div class="stack mx-auto max-w-xl items-center">
                 <h1 class="text-center">{content.philosophy.title}</h1>
-                <p>{content.philosophy.content}</p>
-                <ButtonLink href="{base}{routes.story[LANG]}">{content.philosophy.history_button}</ButtonLink>
+                <p class="article">{content.philosophy.content}</p>
+                <ButtonLink href="{base}{routes.story[LANG]}" class="btn-transparent">
+                    {content.philosophy.history_button}
+                </ButtonLink>
             </div>
             <img class="w-96" src="{base}/images/our-philisophy.jpeg" alt="" />
-        </div>
-    </div>
-</div>
-
-<!-- MARK: Products -->
-<div class="bg-cream">
-    <!-- NOTE: `overflow-hidden` because images may overflow -->
-    <div class="section stack !gap-16 overflow-hidden">
-        <h1 class="text-center">{content.products.title}</h1>
-        <div class="two-cols items-center">
-            <div class="stack">
-                <h2>{content.products.section_1.title}</h2>
-                <h3>{content.products.section_1.subtitle}</h3>
-                <p>{content.products.section_1.content}</p>
-            </div>
-            <div
-                class="flex h-48 items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden"
-            >
-                <img src="{base}/images/biosthetique+eifelturm.jpg" alt="" class="h-full" />
-                <img src="{base}/images/biosthetique_2.png" alt="" class="h-full" />
-            </div>
-        </div>
-        <div class="two-cols items-center">
-            <div class="stack">
-                <h2>{content.products.section_2.title}</h2>
-                <h3>{content.products.section_2.subtitle}</h3>
-                <p>{content.products.section_2.content}</p>
-            </div>
-            <div class="flex h-48 items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
-                <img src="{base}/images/naturalmente.png" alt="" class="h-full" />
-                <img src="{base}/images/naturalmente_2.jpg" alt="" class="h-full" />
-            </div>
         </div>
     </div>
 </div>
@@ -202,7 +182,7 @@
 <div class="bg-white">
     <div class="section stack !gap-16">
         <h1 class="text-center">{content.services.title}</h1>
-        <div class="grid grid-cols-2 gap-4 gap-y-8 lg:grid-cols-4">
+        <div class="grid grid-cols-2 gap-4 gap-y-8 md:grid-cols-4">
             <div class="stack !gap-4">
                 <img src="{base}/images/services_haircut.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.haircut}</h3>
@@ -224,20 +204,54 @@
             <img src="{base}/images/wedding_1.jpeg" alt="" class="" />
             <div class="stack">
                 <h2 class="text-center">{content.services.weddings.title}</h2>
-                <p>{content.services.weddings.content}</p>
+                <p class="article">{content.services.weddings.content}</p>
             </div>
             <img src="{base}/images/wedding_2.jpeg" alt="" class="" />
         </div>
     </div>
 </div>
 
-<div class="stack items-center overflow-hidden bg-neutral-100 py-16">
+<!-- MARK: Products -->
+<div class="bg-cream">
+    <!-- NOTE: `overflow-hidden` because images may overflow -->
+    <div class="section stack !gap-16 overflow-hidden">
+        <h1 class="text-center">{content.products.title}</h1>
+        <div class="two-cols items-center">
+            <div class="stack">
+                <h2>{content.products.section_1.title}</h2>
+                <h3>{content.products.section_1.subtitle}</h3>
+                <p class="article">{content.products.section_1.content}</p>
+            </div>
+            <div
+                class="flex h-48 items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden"
+            >
+                <img src="{base}/images/biosthetique+eifelturm.jpg" alt="" class="h-full" />
+                <img src="{base}/images/biosthetique_2.png" alt="" class="h-full" />
+            </div>
+        </div>
+        <div class="two-cols items-center">
+            <div class="stack">
+                <h2>{content.products.section_2.title}</h2>
+                <h3>{content.products.section_2.subtitle}</h3>
+                <p class="article">{content.products.section_2.content}</p>
+            </div>
+            <div class="flex h-48 items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
+                <img src="{base}/images/naturalmente.png" alt="" class="h-full" />
+                <img src="{base}/images/naturalmente_2.jpg" alt="" class="h-full" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="stack items-center overflow-hidden bg-white py-16">
     <div
         class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-6 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
     >
         {#each Object.values(galleryImages) as src}
-            <img {src} alt="" class="max-h-full max-w-full snap-center" />
+            <img {src} alt="" class="max-h-full max-w-[90%] snap-center" />
         {/each}
     </div>
-    <ButtonLink href="{base}{routes.gallery[LANG]}">{content.gallery_button}</ButtonLink>
+    <ButtonLink href="{base}{routes.gallery[LANG]}" class="btn-transparent">
+        {content.gallery_button}
+    </ButtonLink>
 </div>

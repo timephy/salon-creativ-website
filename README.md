@@ -14,12 +14,13 @@
 - [x] HTML bg-cream
 - [x] Font changes after load
 
+- [x] Makeup oder Make-up (website+insta+co consistently)
 - [ ] Mobile Layout + Desktop Text Width
 - [ ] Image optimizations
-- [ ] Makeup oder Make-up (website+insta+co consistently)
+- [ ] OpenGraph image
 
 - [ ] Animations?
 - [ ] Logo iwo oben?
 - [ ] Longer title?
-- [ ] Replace NavBar logo image with SVG
+- [x] Replace NavBar logo image with SVG
 - [ ] Image SEO for gallery images
