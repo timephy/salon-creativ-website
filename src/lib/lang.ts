@@ -19,7 +19,6 @@ export function detectLang(page: { url: URL }): Lang {
         return "de"
     })()
 
-    console.log(base)
     console.log(`detectLang("${pathname}") -> "${result}"`)
     return result
 }
