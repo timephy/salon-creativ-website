@@ -147,10 +147,10 @@
             <a href="mailto:{EMAIL}">{EMAIL}</a>
         </div>
         <div class="flex gap-2">
-            <a href="https://www.instagram.com/salon.creativ.bz" class="p-1">
+            <a href="https://www.instagram.com/salon.creativ.bz" class="p-1" aria-label="Instagram">
                 <Icon data={instagram} class="size-5" />
             </a>
-            <a href="https://www.facebook.com/SalonCreativVerdings" class="p-1">
+            <a href="https://www.facebook.com/SalonCreativVerdings" class="p-1" aria-label="Facebook">
                 <Icon data={facebook} class="size-5" />
             </a>
         </div>

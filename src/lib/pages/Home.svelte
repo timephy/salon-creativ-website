@@ -129,8 +129,6 @@
 <script lang="ts">
     import { base } from "$app/paths"
     import { page } from "$app/stores"
-    // @ts-expect-error `w-X` no known
-    import IMAGE_COVER from "$images/cover.jpeg?w=1000"
     import { detectLang, routes } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
     import LogoText from "$lib/components/LogoText.svelte"
@@ -147,33 +145,36 @@
 <Seo pageName={content.TITLE} description={content.philosophy.content} />
 
 <!-- MARK: Cover -->
-<div class="h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover" style:background-image="url({IMAGE_COVER})">
-    <div class="section flex h-full flex-col justify-center">
-        <div class="flex h-full w-full max-w-7xl flex-col justify-center">
-            <div class="flex flex-col items-start gap-3 text-white">
-                <h1 class="hidden">Salon CreAtiv</h1>
-                <LogoText class="mb-1 h-14 fill-white md:h-20" />
-                <h3>{content.slogan}</h3>
-                <ButtonLink href="tel:{TEL_1.replaceAll(' ', '')}" type="light">
-                    {content.contact_us}
-                </ButtonLink>
+<div class="relative h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover">
+    <div class="absolute inset-0">
+        <div class="section flex h-full flex-col justify-center">
+            <div class="flex h-full w-full flex-col justify-center">
+                <div class="flex flex-col items-start gap-3 text-white">
+                    <h1 class="hidden">Salon CreAtiv</h1>
+                    <LogoText class="mb-1 h-14 fill-white md:h-20" />
+                    <h3>{content.slogan}</h3>
+                    <ButtonLink href="tel:{TEL_1.replaceAll(' ', '')}" type="light">
+                        {content.contact_us}
+                    </ButtonLink>
+                </div>
             </div>
         </div>
     </div>
+    <enhanced:img src="$images/cover.jpeg?w=500;1000;1500;2000" alt="" class="h-full w-full object-cover" />
 </div>
 
 <!-- MARK: Philosophy -->
 <div class="bg-cream">
     <div class="section">
-        <div class="two-cols w-full max-w-7xl place-items-center">
-            <div class="stack mx-auto max-w-xl items-center">
+        <div class="two-cols w-full place-items-center">
+            <div class="stack mx-auto items-center">
                 <h1 class="text-center">{content.philosophy.title}</h1>
                 <p class="article">{content.philosophy.content}</p>
                 <ButtonLink type="transparent" href="{base}{routes.story[LANG]}">
                     {content.philosophy.history_button}
                 </ButtonLink>
             </div>
-            <enhanced:img class="w-96" src="$images/our-philisophy.jpeg" alt="" />
+            <enhanced:img src="$images/our-philisophy.jpeg?w=384;768" alt="" class="w-96" />
         </div>
     </div>
 </div>

@@ -18,10 +18,13 @@
 - [x] Mobile Layout + Desktop Text Width
 - [x] Logo
 - [x] Replace NavBar logo image with SVG
-- [ ] Image optimizations
+- [x] Image optimizations
+- [x] Cover image as img not as css style
+- [ ] Image alt's
 
 - [ ] OpenGraph image
 - [ ] font change for articles?
 - [ ] Animations?
 - [ ] Longer title?
 - [ ] Image SEO for gallery images
+- [ ] hreflang is relative, maybe needs to be absolute?
