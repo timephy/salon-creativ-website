@@ -19,6 +19,7 @@ const config = {
         }),
         paths: {
             base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
+            // NOTE: will not allow `base` from `$app/paths` to be relative (e.g. `..`, so it is able to be `replace`d)
             relative: false,
         },
         alias: {
