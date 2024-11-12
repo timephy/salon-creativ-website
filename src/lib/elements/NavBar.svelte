@@ -19,6 +19,7 @@
 >
     <div class="flex shrink-0 items-center">
         <a href="{base}{routes['home'][LANG]}" aria-label="Home">
+            <h1 class="hidden">Salon CreAtiv</h1>
             <LogoText class="h-9 fill-black md:h-10" />
         </a>
     </div>

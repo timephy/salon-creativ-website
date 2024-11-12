@@ -56,7 +56,7 @@
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
                     content:
-                        "Nel 1948, lo scienziato Marcel Contier fondò La Biosthétique a Parigi. Il suo obiettivo: trovare la cura perfetta per ogni tipo di pelle e di ogni tipo di capello. È già nel nome che ha dato alla sua azienda: Biologia ed Estetica, Vita e Bellezza.\nQuesto significa nel lavoro quotidiano: i migliori ingredenti naturali per i migliori prodotti, l´artigiananto perfetto e la concentrazione su ciò che è più importante: le persone",
+                        "Nel 1948, lo scienziato Marcel Contier fondò La Biosthétique a Parigi. Il suo obiettivo: trovare la cura perfetta per ogni tipo di pelle e di ogni tipo di capello. È già nel nome che ha dato alla sua azienda: Biologia ed Estetica, Vita e Bellezza.\nQuesto significa nel lavoro quotidiano: i migliori ingredenti naturali per i migliori prodotti, l´artigiananto perfetto e la concentrazione su ciò che è più importante: le persone.",
                 },
                 section_2: {
                     title: "Naturalmente",
@@ -88,7 +88,7 @@
             philosophy: {
                 title: "Our Philosophy",
                 content:
-                    "We, Evelyn and Anna, form the team at Salon CreAtiv and firmly believe that styling and an individual look can significantly enhance one's personality. This is exactly what we love about our work.\n\nWith our craftsmanship, years of experience, and fresh ideas, we bring your visions to life.\n\nWe look forward to see you leave our salon after your visit",
+                    "We, Evelyn and Anna, form the team at Salon CreAtiv and firmly believe that styling and an individual look can significantly enhance one's personality. This is exactly what we love about our work.\n\nWith our craftsmanship, years of experience, and fresh ideas, we bring your visions to life.\n\nWe look forward to see you leave our salon after your visit.",
                 history_button: "Our history",
             },
             products: {
@@ -149,12 +149,10 @@
     <div class="section flex h-full flex-col justify-center">
         <div class="flex h-full w-full max-w-7xl flex-col justify-center">
             <div class="flex flex-col items-start gap-3 text-white">
+                <h1 class="hidden">Salon CreAtiv</h1>
                 <LogoText class="mb-1 h-14 fill-white md:h-20" />
                 <h3>{content.slogan}</h3>
-                <ButtonLink
-                    href="tel:{TEL_1.replaceAll(' ', '')}"
-                    class="rounded-full bg-white/80 px-4 py-2 text-black backdrop-blur-md hover:bg-neutral-200 active:bg-neutral-400"
-                >
+                <ButtonLink href="tel:{TEL_1.replaceAll(' ', '')}" type="light">
                     {content.contact_us}
                 </ButtonLink>
             </div>
@@ -169,7 +167,7 @@
             <div class="stack mx-auto max-w-xl items-center">
                 <h1 class="text-center">{content.philosophy.title}</h1>
                 <p class="article">{content.philosophy.content}</p>
-                <ButtonLink href="{base}{routes.story[LANG]}" class="btn-transparent">
+                <ButtonLink type="transparent" href="{base}{routes.story[LANG]}">
                     {content.philosophy.history_button}
                 </ButtonLink>
             </div>
@@ -182,7 +180,7 @@
 <div class="bg-white">
     <div class="section stack !gap-16">
         <h1 class="text-center">{content.services.title}</h1>
-        <div class="grid grid-cols-2 gap-4 gap-y-8 md:grid-cols-4">
+        <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
             <div class="stack !gap-4">
                 <img src="{base}/images/services_haircut.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
                 <h3 class="text-center">{content.services.subtitles.haircut}</h3>
@@ -200,13 +198,13 @@
                 <h3 class="text-center">{content.services.subtitles.makeup}</h3>
             </div>
         </div>
-        <div class="three-cols items-center justify-center lg:justify-normal">
-            <img src="{base}/images/wedding_1.jpeg" alt="" class="" />
+        <div class="three-cols place-items-center">
+            <img src="{base}/images/wedding_1.jpeg" alt="" class="max-h-72 lg:max-h-none" />
             <div class="stack">
                 <h2 class="text-center">{content.services.weddings.title}</h2>
                 <p class="article">{content.services.weddings.content}</p>
             </div>
-            <img src="{base}/images/wedding_2.jpeg" alt="" class="" />
+            <img src="{base}/images/wedding_2.jpeg" alt="" class="max-h-72 lg:max-h-none" />
         </div>
     </div>
 </div>
@@ -245,13 +243,13 @@
 
 <div class="stack items-center overflow-hidden bg-white py-16">
     <div
-        class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-6 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
+        class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-8 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
     >
         {#each Object.values(galleryImages) as src}
             <img {src} alt="" class="max-h-full max-w-[90%] snap-center" />
         {/each}
     </div>
-    <ButtonLink href="{base}{routes.gallery[LANG]}" class="btn-transparent">
+    <ButtonLink type="transparent" href="{base}{routes.gallery[LANG]}">
         {content.gallery_button}
     </ButtonLink>
 </div>

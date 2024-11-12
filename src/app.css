@@ -2,21 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-    height: 100%;
-    @apply bg-cream;
-}
-
-body {
-    /* min-height: 100%; */
-    height: 100%;
-    /* background-color: blue; */
-
-    @apply font-sans;
-}
-
-/* ================================================================================================================== */
-
 @layer base {
     @font-face {
         font-family: "Butler";
@@ -27,50 +12,44 @@ body {
     }
 }
 
-/* ================================================================================================================== */
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    @apply font-[Butler];
-}
-
-h1 {
-    @apply text-4xl font-medium md:text-6xl;
-}
-
-h2 {
-    @apply text-3xl md:text-4xl;
-}
-
-h3 {
-    @apply text-lg md:text-2xl;
-}
-
-p {
-    @apply whitespace-pre-line;
-}
-
-img,
-iframe {
-    @apply select-none;
-}
-
-/* ================================================================================================================== */
-
-@layer components {
-    /* .container {
-        @apply mx-auto px-4;
-    } */
-
-    .btn {
-        @apply bg-black px-16 py-4 text-white;
+@layer base {
+    html {
+        height: 100%;
+        @apply bg-cream;
     }
-    .btn-transparent {
-        @apply px-16 py-4 hover:bg-black hover:text-white;
+    body {
+        /* min-height: 100%; */
+        height: 100%;
+        /* background-color: blue; */
+
+        @apply font-sans;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply font-[Butler];
+    }
+
+    h1 {
+        @apply text-4xl font-medium md:text-6xl;
+    }
+    h2 {
+        @apply text-3xl md:text-4xl;
+    }
+    h3 {
+        @apply text-lg md:text-2xl;
+    }
+    p {
+        @apply whitespace-pre-line;
+    }
+
+    img,
+    iframe {
+        @apply select-none;
     }
 }
 
@@ -79,7 +58,7 @@ iframe {
         @apply mx-auto w-full max-w-7xl px-8 py-16 md:px-16;
     }
     .article {
-        @apply text-justify;
+        @apply text-justify; /* TODO: Font? */
     }
     .stack {
         @apply flex flex-col justify-center gap-8;
@@ -92,15 +71,17 @@ iframe {
     }
 }
 
-.scrollbar-hide {
-    /* IE and Edge */
-    -ms-overflow-style: none;
+@layer utilities {
+    .scrollbar-hide {
+        /* IE and Edge */
+        -ms-overflow-style: none;
 
-    /* Firefox */
-    scrollbar-width: none;
+        /* Firefox */
+        scrollbar-width: none;
 
-    /* Safari and Chrome */
-    &::-webkit-scrollbar {
-        display: none;
+        /* Safari and Chrome */
+        &::-webkit-scrollbar {
+            display: none;
+        }
     }
 }
