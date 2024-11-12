@@ -33,5 +33,5 @@
         <h1>{content.title}</h1>
         <p class="text-xl">{content.subtitle}</p>
     </div>
-    <ButtonLink href="{base}/">{content.home}</ButtonLink>
+    <ButtonLink type="transparent" href="{base}/">{content.home}</ButtonLink>
 </div>
