@@ -51,6 +51,16 @@
     iframe {
         @apply select-none;
     }
+
+    /* for nice use in flex */
+    picture {
+        /* NOTE: to use the style applied to the img child */
+        @apply contents;
+        & > source {
+            /* NOTE: gap is appled between source */
+            @apply hidden;
+        }
+    }
 }
 
 @layer components {

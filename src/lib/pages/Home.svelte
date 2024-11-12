@@ -129,13 +129,15 @@
 <script lang="ts">
     import { base } from "$app/paths"
     import { page } from "$app/stores"
+    // @ts-expect-error `w-X` no known
+    import IMAGE_COVER from "$images/cover.jpeg?w=1000"
     import { detectLang, routes } from "$lib"
     import ButtonLink from "$lib/components/ButtonLink.svelte"
     import LogoText from "$lib/components/LogoText.svelte"
     import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
     import { TEL_1 } from "$lib/elements/Footer.svelte"
     import Seo from "$lib/elements/Seo.svelte"
-    import { galleryImages } from "./Gallery.svelte"
+    import { galleryImagesSmall } from "./Gallery.svelte"
 
     const LANG = $derived(detectLang($page))
     const content = $derived(CONTENT[LANG])
@@ -145,7 +147,7 @@
 <Seo pageName={content.TITLE} description={content.philosophy.content} />
 
 <!-- MARK: Cover -->
-<div class="h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover" style:background-image="url({base}/images/cover.jpeg)">
+<div class="h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover" style:background-image="url({IMAGE_COVER})">
     <div class="section flex h-full flex-col justify-center">
         <div class="flex h-full w-full max-w-7xl flex-col justify-center">
             <div class="flex flex-col items-start gap-3 text-white">
@@ -171,7 +173,7 @@
                     {content.philosophy.history_button}
                 </ButtonLink>
             </div>
-            <img class="w-96" src="{base}/images/our-philisophy.jpeg" alt="" />
+            <enhanced:img class="w-96" src="$images/our-philisophy.jpeg" alt="" />
         </div>
     </div>
 </div>
@@ -182,29 +184,45 @@
         <h1 class="text-center">{content.services.title}</h1>
         <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
             <div class="stack !gap-4">
-                <img src="{base}/images/services_haircut.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <enhanced:img
+                    src="$images/services_haircut.jpeg?w=300;600"
+                    alt=""
+                    class="aspect-[3/4] grow object-cover"
+                />
                 <h3 class="text-center">{content.services.subtitles.haircut}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="{base}/images/services_coloration.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <enhanced:img
+                    src="$images/services_coloration.jpeg?w=300;600"
+                    alt=""
+                    class="aspect-[3/4] grow object-cover"
+                />
                 <h3 class="text-center">{content.services.subtitles.coloration}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="{base}/images/services_styling.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <enhanced:img
+                    src="$images/services_styling.jpeg?w=300;600"
+                    alt=""
+                    class="aspect-[3/4] grow object-cover"
+                />
                 <h3 class="text-center">{content.services.subtitles.styling}</h3>
             </div>
             <div class="stack !gap-4">
-                <img src="{base}/images/services_makeup.jpeg" alt="" class="aspect-[3/4] grow object-cover" />
+                <enhanced:img
+                    src="$images/services_makeup.jpeg?w=300;600"
+                    alt=""
+                    class="aspect-[3/4] grow object-cover"
+                />
                 <h3 class="text-center">{content.services.subtitles.makeup}</h3>
             </div>
         </div>
         <div class="three-cols place-items-center">
-            <img src="{base}/images/wedding_1.jpeg" alt="" class="max-h-72 lg:max-h-none" />
+            <enhanced:img src="$images/wedding_1.jpeg?w=288;576" alt="" class="max-w-72" />
             <div class="stack">
                 <h2 class="text-center">{content.services.weddings.title}</h2>
                 <p class="article">{content.services.weddings.content}</p>
             </div>
-            <img src="{base}/images/wedding_2.jpeg" alt="" class="max-h-72 lg:max-h-none" />
+            <enhanced:img src="$images/wedding_2.jpeg?w=288;576" alt="" class="max-w-72" />
         </div>
     </div>
 </div>
@@ -220,11 +238,9 @@
                 <h3>{content.products.section_1.subtitle}</h3>
                 <p class="article">{content.products.section_1.content}</p>
             </div>
-            <div
-                class="flex h-48 items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden"
-            >
-                <img src="{base}/images/biosthetique+eifelturm.jpg" alt="" class="h-full" />
-                <img src="{base}/images/biosthetique_2.png" alt="" class="h-full" />
+            <div class="flex items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden">
+                <enhanced:img src="$images/biosthetique+eifelturm.jpg?w=192;384" alt="" class="h-48 w-auto" />
+                <enhanced:img src="$images/biosthetique_2.png?w=192;384" alt="" class="h-48 w-auto" />
             </div>
         </div>
         <div class="two-cols items-center">
@@ -233,9 +249,9 @@
                 <h3>{content.products.section_2.subtitle}</h3>
                 <p class="article">{content.products.section_2.content}</p>
             </div>
-            <div class="flex h-48 items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
-                <img src="{base}/images/naturalmente.png" alt="" class="h-full" />
-                <img src="{base}/images/naturalmente_2.jpg" alt="" class="h-full" />
+            <div class="flex items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
+                <enhanced:img src="$images/naturalmente.png?w=192;384" alt="" class="h-48 w-auto" />
+                <enhanced:img src="$images/naturalmente_2.jpg?w=192;384" alt="" class="h-48 w-auto" />
             </div>
         </div>
     </div>
@@ -245,8 +261,9 @@
     <div
         class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-8 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
     >
-        {#each Object.values(galleryImages) as src}
-            <img {src} alt="" class="max-h-full max-w-[90%] snap-center" />
+        {#each Object.values(galleryImagesSmall) as src}
+            <!-- NOTE: w-full to grow to full width, max-w to show images beside on mobile, max-h to not grow past parent -->
+            <enhanced:img {src} alt="" class="max-h-full w-full max-w-[85%] snap-center" />
         {/each}
     </div>
     <ButtonLink type="transparent" href="{base}{routes.gallery[LANG]}">

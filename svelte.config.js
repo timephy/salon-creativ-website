@@ -20,12 +20,15 @@ const config = {
         paths: {
             base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
         },
+        alias: {
+            $images: "src/images",
+        },
     },
 
-    // TODO: not yet possible as `svelte-awesome` is still using the old syntax
-    // compilerOptions: {
-    //     runes: true,
-    // },
+    compilerOptions: {
+        // TODO: not yet possible as `svelte-awesome` is still using the old syntax
+        //     runes: true,
+    },
 }
 
 export default config

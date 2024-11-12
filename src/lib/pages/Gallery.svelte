@@ -1,10 +1,26 @@
 <script lang="ts" module>
-    export const galleryImages: string[] = (() => {
-        const images = import.meta.glob("/static/images/gallery/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+    export const galleryImagesSmall: string[] = (() => {
+        const images = import.meta.glob("$images/gallery/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
+            query: {
+                enhanced: true,
+                w: "200;400",
+            },
         }) as Record<string, { default: string }>
-        return Object.values(images).map((image) => image.default.replace("/static", ""))
+        return Object.values(images).map((img) => img.default)
     })()
+    export const galleryImagesLarge: string[] = (() => {
+        const images = import.meta.glob("$images/gallery/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+            eager: true,
+            query: {
+                enhanced: true,
+                w: "400;800",
+            },
+        }) as Record<string, { default: string }>
+        return Object.values(images).map((img) => img.default)
+    })()
+
+    /* ============================================================================================================== */
 
     const CONTENT = {
         de: {
@@ -35,9 +51,9 @@
 <div class="section stack text-center">
     <h1>{content.title}</h1>
 
-    <div class="columns-1 gap-6 md:columns-2 lg:columns-3 [&>img:not(:first-child)]:mt-6">
-        {#each Object.values(galleryImages) as src}
-            <img {src} alt="" />
+    <div class="columns-1 gap-6 md:columns-2 lg:columns-3 [&>picture:not(:first-child)>img]:mt-6">
+        {#each galleryImagesLarge as img}
+            <enhanced:img src={img} alt="" />
         {/each}
     </div>
 </div>
