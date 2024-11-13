@@ -218,7 +218,7 @@
             <h1>{content.services.title}</h1>
             <p class="text-lg">{content.services.subtitle}</p>
         </div>
-        <div class="grid grid-cols-2 items-start gap-4 sm:gap-8 lg:grid-cols-4">
+        <div class="grid grid-cols-2 items-start gap-4 sm:gap-8 md:grid-cols-4">
             <div class="stack grow gap-2 text-center">
                 <enhanced:img
                     src="$images/services_haircut.jpeg?w=300;600"
