@@ -1,7 +1,7 @@
 <script lang="ts" module>
     const CONTENT = {
         de: {
-            TITLE: "Hair and Makeup in Südtirol",
+            TITLE: "Hair und Makeup in Südtirol",
             slogan: "Dein Haar und Makeup Salon in Südtirol",
             philosophy: {
                 title: "Unsere Philosophie",
