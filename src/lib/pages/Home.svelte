@@ -11,7 +11,7 @@
             },
             products: {
                 title: "Unsere Produkte",
-                subtitle: "Diese Produkte verwenden wir um uns um dich zu kümmern.",
+                subtitle: "Diese Produkte verwenden wir für das Wohlbefinden deiner Haut und Haare.",
                 section_1: {
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
@@ -27,7 +27,7 @@
             },
             services: {
                 title: "Unsere Dienstleistungen",
-                subtitle: "Diese Dienstleistungen bieten wir an, wir stimmen sie auf deine Wünsche ab.",
+                subtitle: "Diese Dienstleistungen bieten wir an und stimmen sie auf deine Wünsche ab.",
                 subtitles: {
                     haircut: "HAIRCUT",
                     haircut_desc: "Wir schneiden Haare für Damen, Herren und Kinder.",
@@ -58,7 +58,7 @@
             },
             products: {
                 title: "Nostri Prodotti",
-                subtitle: "Questi prodotti usiamo per prendere cura di te.",
+                subtitle: "Utilizziamo questi prodotti per il benessere della tua pelle e dei tuoi capelli.",
                 section_1: {
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
@@ -74,7 +74,7 @@
             },
             services: {
                 title: "Nostri Servizi",
-                subtitle: "Questi servizi offriamo, li adattiamo ai tuoi desideri.",
+                subtitle: "Offriamo questi servizi e li adattiamo alle vostre esigenze.",
                 subtitles: {
                     haircut: "HAIRCUT",
                     haircut_desc: "Tagliamo capelli per donne, uomini e bambini.",
@@ -105,7 +105,7 @@
             },
             products: {
                 title: "Our Products",
-                subtitle: "We use these products to take care of you.",
+                subtitle: "We use these products for the well-being of your skin and hair.",
                 section_1: {
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
@@ -121,7 +121,7 @@
             },
             services: {
                 title: "Our Services",
-                subtitle: "These services we offer, we tailor them to your wishes.",
+                subtitle: "We offer these services and tailor them to your needs.",
                 subtitles: {
                     haircut: "HAIRCUT",
                     haircut_desc: "We cut hair for women, men and children.",
@@ -218,52 +218,48 @@
             <h1>{content.services.title}</h1>
             <p class="text-lg">{content.services.subtitle}</p>
         </div>
-        <div class="grid grid-cols-2 gap-8 lg:grid-cols-4">
-            <div class="stack gap-2 text-center">
+        <div class="grid grid-cols-2 items-start gap-4 sm:gap-8 lg:grid-cols-4">
+            <div class="stack grow gap-2 text-center">
                 <enhanced:img
                     src="$images/services_haircut.jpeg?w=300;600"
                     alt="A haircut in progress"
-                    class="mb-4 aspect-[3/4] grow object-cover"
+                    class="mb-4 aspect-[3/4] object-cover"
                 />
                 <h3>{content.services.subtitles.haircut}</h3>
-                <!-- NOTE: This fixes these p's to 3 lines height -->
-                <p class="line-clamp-3 h-[60px] text-sm md:h-[72px] md:text-base">
+                <p class="text-sm sm:text-base">
                     {content.services.subtitles.haircut_desc}
                 </p>
             </div>
-            <div class="stack gap-2 text-center">
+            <div class="stack grow gap-2 text-center">
                 <enhanced:img
                     src="$images/services_coloration.jpeg?w=300;600"
                     alt="A color palette of hair colors"
-                    class="mb-4 aspect-[3/4] grow object-cover"
+                    class="mb-4 aspect-[3/4] object-cover"
                 />
                 <h3>{content.services.subtitles.coloration}</h3>
-                <!-- NOTE: This fixes these p's to 3 lines height -->
-                <p class="line-clamp-3 h-[60px] text-sm md:h-[72px] md:text-base">
+                <p class="text-sm sm:text-base">
                     {content.services.subtitles.coloration_desc}
                 </p>
             </div>
-            <div class="stack gap-2 text-center">
+            <div class="stack grow gap-2 text-center">
                 <enhanced:img
                     src="$images/services_styling.jpeg?w=300;600"
                     alt="Hair styling in progress"
-                    class="mb-4 aspect-[3/4] grow object-cover"
+                    class="mb-4 aspect-[3/4] object-cover"
                 />
                 <h3>{content.services.subtitles.styling}</h3>
-                <!-- NOTE: This fixes these p's to 3 lines height -->
-                <p class="line-clamp-3 h-[60px] text-sm md:h-[72px] md:text-base">
+                <p class="text-sm sm:text-base">
                     {content.services.subtitles.styling_desc}
                 </p>
             </div>
-            <div class="stack gap-2 text-center">
+            <div class="stack grow gap-2 text-center">
                 <enhanced:img
                     src="$images/services_makeup.jpeg?w=300;600"
                     alt="Makeup styling in progress"
-                    class="mb-4 aspect-[3/4] grow object-cover"
+                    class="mb-4 aspect-[3/4] object-cover"
                 />
                 <h3>{content.services.subtitles.makeup}</h3>
-                <!-- NOTE: This fixes these p's to 3 lines height -->
-                <p class="line-clamp-3 h-[60px] text-sm sm:text-base md:h-[72px]">
+                <p class="text-sm sm:text-base">
                     {content.services.subtitles.makeup_desc}
                 </p>
             </div>
