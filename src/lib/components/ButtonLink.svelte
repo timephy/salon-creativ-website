@@ -2,15 +2,20 @@
     import chevron_right from "@timephy/tui-icons-svelte/chevron_right"
     import type { Snippet } from "svelte"
     import { Icon } from "svelte-awesome"
+    import type { IconType } from "svelte-awesome/components/Icon.svelte"
 
     const {
         href,
         children,
         type,
+        icon = chevron_right,
+        class: CLASS_2 = "",
     }: {
         href: string
-        children: Snippet
+        children?: Snippet
         type: "light" | "transparent"
+        icon?: IconType
+        class?: string
     } = $props()
 
     const CLASS = $derived.by(() => {
@@ -23,7 +28,9 @@
     })
 </script>
 
-<a {href} class="flex items-center gap-2 rounded-full py-2 pl-5 pr-3 {CLASS}">
-    {@render children()}
-    <Icon data={chevron_right} class="pt-0.5" />
+<a {href} class="flex items-center gap-2.5 rounded-full px-4 py-2 {children ? 'pl-5' : ''} {CLASS} {CLASS_2}">
+    {#if children}
+        {@render children()}
+    {/if}
+    <Icon data={icon} class="pt-0.5" />
 </a>

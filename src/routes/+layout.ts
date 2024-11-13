@@ -1,2 +1,5 @@
+import { dev } from "$app/environment"
+
 export const prerender = true
-export const csr = false
+// TODO: Remove this when the issue is fixed
+export const csr = dev

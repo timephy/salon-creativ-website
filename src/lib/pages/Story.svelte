@@ -58,7 +58,11 @@
                 <h1 class="text-center">{content.subtitle}</h1>
                 <p>{content.content_1}</p>
             </div>
-            <enhanced:img src="$images/story_1.jpeg?w=384;768" alt="" class="w-96" />
+            <enhanced:img
+                src="$images/story_1.jpeg?w=384;768"
+                alt="The team of Salon CreAtiv, Evelyn and Anna"
+                class="w-96"
+            />
         </div>
     </div>
 </div>
@@ -71,8 +75,16 @@
                 <p>{content.content_2}</p>
             </div>
             <div class="flex justify-center gap-6 overflow-hidden lg:order-first">
-                <enhanced:img src="$images/story_2.jpeg?w=200;400" alt="" class="h-64 w-auto" />
-                <enhanced:img src="$images/story_3.jpeg?w=200;400" alt="" class="h-64 w-auto" />
+                <enhanced:img
+                    src="$images/story_2.jpeg?w=200;400"
+                    alt="Team member Evelyn styling a woman"
+                    class="h-64 w-auto"
+                />
+                <enhanced:img
+                    src="$images/story_3.jpeg?w=200;400"
+                    alt="Team member Anna styling a woman"
+                    class="h-64 w-auto"
+                />
             </div>
         </div>
     </div>

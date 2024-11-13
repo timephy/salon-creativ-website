@@ -6,7 +6,7 @@
 - [x] Canonical URLs
   - [x] Provide lang alternative routes for all routes
 - [x] Set lang in html
-  - [ ] is not yet updated by the client when the language changes
+  - [-] is not yet updated by the client when the language changes
 - [x] robots.txt / sitemap.txt
 - [x] gzip + co
 - [x] Font
@@ -20,11 +20,30 @@
 - [x] Replace NavBar logo image with SVG
 - [x] Image optimizations
 - [x] Cover image as img not as css style
-- [ ] Image alt's
+- [-] Animations?
+
+- [x] Kontaktiere uns 📞, ✉️, 📍 buttons in Cover
+- [-] Longer title?
+- [x] Image alt's
+
+- [x] Services, add description of "Styling" ("we blow dry, hair spray, etc., etc.")
+- [x] Products: "These are the products we use every day"
+- [?] Gallery+Story, have a "Zurück zur Startseite" button
+
+- [ ] Change the order of the Gallery
+- [ ] Insta Feed embedded on Website
+- [ ] font change for articles?
+
+### Near Future
 
 - [ ] OpenGraph image
-- [ ] font change for articles?
-- [ ] Animations?
-- [ ] Longer title?
-- [ ] Image SEO for gallery images
+- [ ] Order: Philosophy, Gallery, Services, Products, Insta Feed
+- [ ] Replace/Improve Services Images
+- [ ] Show Google Review on Website somewhere as social proof
 - [ ] hreflang is relative, maybe needs to be absolute?
+
+### Far Future
+
+- [ ] Gallery, hover on image reveals Date and Description
+  - [ ] Image SEO for gallery images
+- [ ] Create a Weedings subpage

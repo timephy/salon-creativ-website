@@ -65,13 +65,13 @@
 
 @layer components {
     .section {
-        @apply mx-auto w-full max-w-7xl px-8 py-16 md:px-16;
-    }
-    .article {
-        @apply text-justify; /* TODO: Font? */
+        @apply mx-auto w-full max-w-[74rem] px-8 py-16 md:px-16;
     }
     .stack {
         @apply flex flex-col justify-center gap-8;
+    }
+    .article {
+        @apply text-justify; /* TODO: Font? */
     }
     .two-cols {
         @apply grid grid-cols-1 gap-16 lg:grid-cols-2;
