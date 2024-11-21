@@ -1,6 +1,6 @@
 <script lang="ts" module>
     export const galleryImagesSmall: string[] = (() => {
-        const images = import.meta.glob("$images/gallery/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+        const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
@@ -10,7 +10,7 @@
         return Object.values(images).map((img) => img.default)
     })()
     export const galleryImagesLarge: string[] = (() => {
-        const images = import.meta.glob("$images/gallery/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+        const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
