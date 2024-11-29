@@ -33,6 +33,7 @@
 - [ ] Change the order of the Gallery
 - [ ] Insta Feed embedded on Website
 - [ ] font change for articles?
+- [ ] Naturalmente logo letters have white space in them
 
 ### Near Future
 
