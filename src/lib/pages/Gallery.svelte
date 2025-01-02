@@ -20,6 +20,27 @@
         return Object.values(images).map((img) => img.default)
     })()
 
+    export const galleryImagesSmall_wedding: string[] = (() => {
+        const images = import.meta.glob("$images/gallery/wedding/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+            eager: true,
+            query: {
+                enhanced: true,
+                w: "200;400",
+            },
+        }) as Record<string, { default: string }>
+        return Object.values(images).map((img) => img.default)
+    })()
+    export const galleryImagesLarge_wedding: string[] = (() => {
+        const images = import.meta.glob("$images/gallery/wedding/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+            eager: true,
+            query: {
+                enhanced: true,
+                w: "400;800",
+            },
+        }) as Record<string, { default: string }>
+        return Object.values(images).map((img) => img.default)
+    })()
+
     /* ============================================================================================================== */
 
     const CONTENT = {

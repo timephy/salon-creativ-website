@@ -3,6 +3,7 @@
     import { page } from "$app/stores"
     import { detectLang, detectRoute, routes, type Lang } from "$lib"
     import LogoText from "$lib/components/LogoText.svelte"
+    import { routeNames, type RouteType } from "$lib/routes"
 
     const {
         class: CLASS,
@@ -23,9 +24,26 @@
             <LogoText class="h-9 fill-black md:h-10" />
         </a>
     </div>
+
+    <div class="flex justify-end gap-1 text-sm md:gap-2">
+        {#snippet route(route: RouteType)}
+            <a
+                href="{base}{routes[route][LANG]}"
+                class="p-2 underline-offset-[6px] {ROUTE === route ? 'underline' : ''}"
+            >
+                {routeNames[route][LANG]}
+            </a>
+        {/snippet}
+
+        {@render route("home")}
+        {@render route("story")}
+        {@render route("wedding")}
+        {@render route("gallery")}
+    </div>
+
     <div class="flex justify-end gap-1 text-sm md:gap-2">
         {#snippet lang(lang: Lang)}
-            <a href="{base}{routes[ROUTE][lang]}" class="p-2 underline-offset-8 {LANG === lang ? 'underline' : ''}">
+            <a href="{base}{routes[ROUTE][lang]}" class="p-2 underline-offset-[6px] {LANG === lang ? 'underline' : ''}">
                 {lang.toUpperCase()}
             </a>
         {/snippet}

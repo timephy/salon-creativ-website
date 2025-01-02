@@ -42,6 +42,7 @@
 - [ ] Replace/Improve Services Images
 - [ ] Show Google Review on Website somewhere as social proof
 - [ ] hreflang is relative, maybe needs to be absolute?
+- [ ] <https://svelte.dev/docs/kit/hooks#Universal-hooks-reroute>
 
 ### Far Future
 

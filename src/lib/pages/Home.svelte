@@ -8,6 +8,7 @@
                 content:
                     "Wir, Evelyn und Anna bilden gemeinsam das Team Salon CreAtiv und glauben fest daran, dass Styling und ein individueller Look, die eigene Persönlichkeit erheblich stärken können. Genau das lieben wir an unserer Arbeit.\n\nMit unserem handwerklichen Know-how, langjähriger Erfahrung und frischen Ideen verwirklichen wir deine Vorstellungen.\n\nWir freuen uns, wenn du nach deinem Besuch ein Stück glücklicher die Welt betrittst.",
                 history_button: "Unsere Geschichte",
+                wedding_button: "Über Hochzeiten",
             },
             products: {
                 title: "Unsere Produkte",
@@ -45,7 +46,6 @@
                 },
             },
             gallery_button: "Zur Galerie",
-            contact_us: "Kontaktiere uns",
         },
         it: {
             TITLE: "Capelli e Trucco in Alto Adige",
@@ -55,6 +55,7 @@
                 content:
                     "Noi, Evelyn e Anna siamo il team Salon CreAtiv e crediamo fermamente che lo styling e il look individuale possano rafforzare la propria personalitá. È questo che amiamo del nostro lavoro.\n\nCon il nostro know-how artigianale, l'esperienza e l'idee nuove realizziamo le vostre idee.\n\nSaremo felici se dopo la nostra visita enterete un po piú felici nel mondo.",
                 history_button: "Nostra Storia",
+                wedding_button: "Di Matrimoni",
             },
             products: {
                 title: "Nostri Prodotti",
@@ -79,9 +80,11 @@
                     haircut: "HAIRCUT",
                     haircut_desc: "Tagliamo capelli per donne, uomini e bambini.",
                     coloration: "COLORATION",
-                    coloration_desc: "Ci occupiamo di colorazione dei capelli, dai colpi di sole alle tinture complete.",
+                    coloration_desc:
+                        "Ci occupiamo di colorazione dei capelli, dai colpi di sole alle tinture complete.",
                     styling: "STYLING",
-                    styling_desc: "Creiamo acconciature e piege per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
+                    styling_desc:
+                        "Creiamo acconciature e piege per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
                     makeup: "MAKEUP",
                     makeup_desc: "Realizziamo makeup per ogni occasione, dai  matrimoni alla routine quotidiana.",
                 },
@@ -92,7 +95,6 @@
                 },
             },
             gallery_button: "Alla Galleria",
-            contact_us: "Contattaci",
         },
         en: {
             TITLE: "Hair and Makeup in South Tyrol",
@@ -102,6 +104,7 @@
                 content:
                     "We, Evelyn and Anna, form the team at Salon CreAtiv and firmly believe that styling and an individual look can significantly enhance one's personality. This is exactly what we love about our work.\n\nWith our craftsmanship, years of experience, and fresh ideas, we bring your visions to life.\n\nWe look forward to see you leave our salon after your visit.",
                 history_button: "Our history",
+                wedding_button: "About weddings",
             },
             products: {
                 title: "Our Products",
@@ -130,7 +133,8 @@
                     styling: "STYLING",
                     styling_desc: "We create hairstyles for any occasion, from weddings to everyday looks.",
                     makeup: "MAKEUP",
-                    makeup_desc: "We are specialize in makeup for every occasion, whether it's a wedding or a daily look.",
+                    makeup_desc:
+                        "We are specialize in makeup for every occasion, whether it's a wedding or a daily look.",
                 },
                 weddings: {
                     title: "Weddings",
@@ -139,7 +143,6 @@
                 },
             },
             gallery_button: "To the gallery",
-            contact_us: "Contact us",
         },
     }
 </script>
@@ -151,10 +154,8 @@
     import ButtonLink from "$lib/components/ButtonLink.svelte"
     import LogoText from "$lib/components/LogoText.svelte"
     import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
-    import { EMAIL, TEL_1 } from "$lib/elements/Footer.svelte"
+    import ContactDial from "$lib/elements/ContactDial.svelte"
     import Seo from "$lib/elements/Seo.svelte"
-    import envelope_fill from "@timephy/tui-icons-svelte/envelope_fill"
-    import telephone_fill from "@timephy/tui-icons-svelte/telephone_fill"
     import { galleryImagesSmall } from "./Gallery.svelte"
 
     const LANG = $derived(detectLang($page))
@@ -173,12 +174,7 @@
                     <h1 class="hidden">Salon CreAtiv</h1>
                     <LogoText class="mb-1 h-14 fill-white md:h-20" />
                     <h3>{content.slogan}</h3>
-                    <div class="flex gap-3">
-                        <ButtonLink href="tel:{TEL_1.replaceAll(' ', '')}" type="light" icon={telephone_fill}>
-                            {content.contact_us}
-                        </ButtonLink>
-                        <ButtonLink href="mailto:{EMAIL}" type="light" icon={envelope_fill} class="!px-3" />
-                    </div>
+                    <ContactDial />
                 </div>
             </div>
         </div>
@@ -273,6 +269,11 @@
             <div class="stack">
                 <h2 class="text-center">{content.services.weddings.title}</h2>
                 <p class="article">{content.services.weddings.content}</p>
+                <div class="flex flex-col items-center">
+                    <ButtonLink type="transparent" href="{base}{routes.wedding[LANG]}">
+                        {content.philosophy.wedding_button}
+                    </ButtonLink>
+                </div>
             </div>
             <enhanced:img
                 src="$images/wedding_2.jpeg?w=288;576"
