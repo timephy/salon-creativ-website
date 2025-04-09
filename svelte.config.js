@@ -8,9 +8,6 @@ const config = {
     preprocess: vitePreprocess(),
 
     kit: {
-        // adapter-auto only supports some environments, see https://kit.svelte.dev/docs/adapter-auto for a list.
-        // If your environment is not supported, or you settled on a specific environment, switch out the adapter.
-        // See https://kit.svelte.dev/docs/adapters for more information about adapters.
         adapter: adapter({
             strict: true,
             fallback: "404.html",
@@ -18,7 +15,7 @@ const config = {
             precompress: true,
         }),
         paths: {
-            base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
+            // base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
             // NOTE: will not allow `base` from `$app/paths` to be relative (e.g. `..`, so it is able to be `replace`d)
             relative: false,
         },
