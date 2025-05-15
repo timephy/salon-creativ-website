@@ -11,7 +11,7 @@
         },
         it: {
             title: "Storia Salon CreAtiv",
-            subtitle: "Nostra Storia",
+            subtitle: "La Nostra Storia",
             content_1:
                 "Siamo Evelyn e Anna, il duo madre-figlia dietro il salone Creativ. Io, Anna, sono anche responsabile dei social media di Creativ e vorrei condividere con voi un po’ della nostra storia. Mia madre Evelyn lavora da oltre 30 anni nel settore dei capelli e del trucco. Grazie alla sua esperienza lavorativa in dieci saloni diversi e alle numerose formazioni in grandi città, ha accumulato una vasta conoscenza. Fin da bambina, ho trovato affascinante ciò che faceva e, dopo aver terminato la scuola, ho scoperto di avere una vera passione per questa professione. Così, sono entrata a far parte del team.\n\nPer noi sono fondamentali la formazione continua e i corsi per sperimentare le ultime novità. Il contatto quotidiano con i nostri clienti ci fornisce una grande energia positiva e motivazione. Oggi siamo orgogliose di poter contare due sedi nel nostro portfolio. Siamo convinte che lo styling e un look personalizzato possano aumentare enormemente la fiducia in sé stessi e questo e ciò che amiamo nel nostro lavoro: aiutare le persone a sentirsi fantastiche.\n\nVi aspettiamo ogni giorno con gioia!",
             content_2:
