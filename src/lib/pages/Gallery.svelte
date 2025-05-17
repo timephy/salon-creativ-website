@@ -1,22 +1,24 @@
 <script lang="ts" module>
-    export const galleryImagesSmall: string[] = (() => {
+    import type { Picture } from "vite-imagetools"
+
+    export const galleryImagesSmall: Picture[] = (() => {
         const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
                 w: "200;400",
             },
-        }) as Record<string, { default: string }>
+        }) as Record<string, { default: Picture }>
         return Object.values(images).map((img) => img.default)
     })()
-    export const galleryImagesLarge: string[] = (() => {
+    export const galleryImagesLarge: Picture[] = (() => {
         const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
                 w: "400;800",
             },
-        }) as Record<string, { default: string }>
+        }) as Record<string, { default: Picture }>
         return Object.values(images).map((img) => img.default)
     })()
 
@@ -52,8 +54,8 @@
     <h1>{content.title}</h1>
 
     <div class="columns-1 gap-6 md:columns-2 lg:columns-3 [&>picture:not(:first-child)>img]:mt-6">
-        {#each galleryImagesLarge as img}
-            <enhanced:img src={img} alt="" />
+        {#each galleryImagesLarge as src}
+            <enhanced:img {src} alt="" />
         {/each}
     </div>
 </div>

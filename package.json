@@ -36,6 +36,7 @@
     "dependencies": {
         "@timephy/tui-icons-svelte": "^1.11.9",
         "prettier-plugin-tailwindcss": "^0.6.9",
-        "svelte-awesome": "^3.3.5"
+        "svelte-awesome": "^3.3.5",
+        "vite-imagetools": "^7.1.0"
     }
 }
