@@ -10,12 +10,14 @@
         type,
         icon = chevron_right,
         class: CLASS_2 = "",
+        viewTransitionName,
     }: {
         href: string
         children?: Snippet
         type: "light" | "transparent"
         icon?: IconType
         class?: string
+        viewTransitionName?: string
     } = $props()
 
     const CLASS = $derived.by(() => {
@@ -28,9 +30,24 @@
     })
 </script>
 
-<a {href} class="flex items-center gap-2.5 rounded-full px-4 py-2 {children ? 'pl-5' : ''} {CLASS} {CLASS_2}">
+<a
+    {href}
+    class="flex items-center gap-2.5 rounded-full px-4 py-2 {children ? 'pl-5' : ''} {CLASS} {CLASS_2}"
+    style:view-transition-name={viewTransitionName}
+>
     {#if children}
-        {@render children()}
+        <div style:view-transition-name={viewTransitionName ? `text-${viewTransitionName}` : ""}>
+            {@render children()}
+        </div>
     {/if}
-    <Icon data={icon} class="pt-0.5" />
+    <div style:view-transition-name={viewTransitionName ? `icon-${viewTransitionName}` : ""}>
+        <Icon data={icon} class="pt-0.5" />
+    </div>
 </a>
+
+<style>
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+        height: 100%;
+    }
+</style>

@@ -4,11 +4,24 @@
     import Footer from "$lib/elements/Footer.svelte"
     import NavBar from "$lib/elements/NavBar.svelte"
     import type { Snippet } from "svelte"
+    import { onNavigate } from "$app/navigation"
+
     const {
         children,
     }: {
         children: Snippet
     } = $props()
+
+    onNavigate((navigation) => {
+        if (!document.startViewTransition) return
+
+        return new Promise((resolve) => {
+            document.startViewTransition(async () => {
+                resolve()
+                await navigation.complete
+            })
+        })
+    })
 </script>
 
 <main class="flex min-h-full flex-col pt-16">

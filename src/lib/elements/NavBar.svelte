@@ -15,6 +15,7 @@
 </script>
 
 <div
+    id="NavBar"
     class="z-50 flex h-16 items-center justify-between gap-8 border-b-[0.5px] border-neutral-300 bg-cream/75 px-8 backdrop-blur-md md:px-16 {CLASS}"
 >
     <div class="flex shrink-0 items-center">
@@ -35,3 +36,9 @@
         {@render lang("en")}
     </div>
 </div>
+
+<style>
+    #NavBar {
+        view-transition-name: navbar;
+    }
+</style>
