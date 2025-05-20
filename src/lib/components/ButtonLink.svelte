@@ -35,14 +35,8 @@
     class="flex items-center gap-2.5 rounded-full px-4 py-2 {children ? 'pl-5' : ''} {CLASS} {CLASS_2}"
     style:view-transition-name={viewTransitionName}
 >
-    {#if children}
-        <div style:view-transition-name={viewTransitionName ? `text-${viewTransitionName}` : ""}>
-            {@render children()}
-        </div>
-    {/if}
-    <div style:view-transition-name={viewTransitionName ? `icon-${viewTransitionName}` : ""}>
-        <Icon data={icon} class="pt-0.5" />
-    </div>
+    {@render children?.()}
+    <Icon data={icon} class="pt-0.5" />
 </a>
 
 <style>
