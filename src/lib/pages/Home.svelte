@@ -54,7 +54,7 @@
                 title: "Nostra Filosofia",
                 content:
                     "Noi, Evelyn e Anna siamo il team Salon CreAtiv e crediamo fermamente che lo styling e il look individuale possano rafforzare la propria personalitá. È questo che amiamo del nostro lavoro.\n\nCon il nostro know-how artigianale, l'esperienza e l'idee nuove realizziamo le vostre idee.\n\nSaremo felici se dopo la nostra visita enterete un po piú felici nel mondo.",
-                history_button: "Nostra Storia",
+                history_button: "La Nostra Storia",
             },
             products: {
                 title: "Nostri Prodotti",
@@ -79,9 +79,11 @@
                     haircut: "HAIRCUT",
                     haircut_desc: "Tagliamo capelli per donne, uomini e bambini.",
                     coloration: "COLORATION",
-                    coloration_desc: "Ci occupiamo di colorazione dei capelli, dai colpi di sole alle tinture complete.",
+                    coloration_desc:
+                        "Ci occupiamo di colorazione dei capelli, dai colpi di sole alle tinture complete.",
                     styling: "STYLING",
-                    styling_desc: "Creiamo acconciature e piege per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
+                    styling_desc:
+                        "Creiamo acconciature e piege per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
                     makeup: "MAKEUP",
                     makeup_desc: "Realizziamo makeup per ogni occasione, dai  matrimoni alla routine quotidiana.",
                 },
@@ -130,7 +132,8 @@
                     styling: "STYLING",
                     styling_desc: "We create hairstyles for any occasion, from weddings to everyday looks.",
                     makeup: "MAKEUP",
-                    makeup_desc: "We are specialize in makeup for every occasion, whether it's a wedding or a daily look.",
+                    makeup_desc:
+                        "We are specialize in makeup for every occasion, whether it's a wedding or a daily look.",
                 },
                 weddings: {
                     title: "Weddings",
