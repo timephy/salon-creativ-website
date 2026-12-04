@@ -15,14 +15,15 @@
             seis: {
                 title: "Seis",
                 subtitle1: "Öffungszeiten",
-                content1: "Mittwoch: 08:00 - 17:00\nFreitag: 08:00 - 17:00\nSamstag: 08:00 - 16:00",
+                content1:
+                    "Mittwoch: 08:00 - 17:00\nDonnerstag: 08:00 - 17:00\nFreitag: 08:00 - 17:00\nSamstag: 08:00 - 16:00",
                 subtitle2: "Standort",
                 content2: "Seis, Laurinstraße 8",
             },
             verdings: {
                 title: "Verdings",
                 subtitle1: "Öffungszeiten",
-                content1: "Dienstag: 13:00 - 20:00\nDonnerstag: 08:00 - 16:00\n\n", // NOTE: newlines here for spacing (only creates one newline)
+                content1: "Dienstag: 13:00 - 20:00\nDonnerstag: 08:00 - 16:00\n\n\n", // NOTE: newlines here for spacing (matches the line count of the other location)
                 subtitle2: "Standort",
                 content2: "Klausen, Verdings 76",
             },
@@ -34,14 +35,15 @@
             seis: {
                 title: "Siusi",
                 subtitle1: "Orari",
-                content1: "Mercoledì: 08:00 - 17:00\nVenerdì: 08:00 - 17:00\nSabato: 08:00 - 16:00",
+                content1:
+                    "Mercoledì: 08:00 - 17:00\nGiovedì: 08:00 - 17:00\nVenerdì: 08:00 - 17:00\nSabato: 08:00 - 16:00",
                 subtitle2: "Posizione",
                 content2: "Siusi, Via Laurin 8",
             },
             verdings: {
                 title: "Verdings",
                 subtitle1: "Orari",
-                content1: "Martedì: 13:00 - 20:00\nGiovedì: 08:00 - 16:00\n\n", // NOTE: newlines here for spacing (only creates one newline)
+                content1: "Martedì: 13:00 - 20:00\nGiovedì: 08:00 - 16:00\n\n\n", // NOTE: newlines here for spacing (matches the line count of the other location)
                 subtitle2: "Posizione",
                 content2: "Chiusa, Verdings 76",
             },
@@ -53,14 +55,15 @@
             seis: {
                 title: "Seis",
                 subtitle1: "Opening Hours",
-                content1: "Wednesday: 08:00 - 17:00\nFriday: 08:00 - 17:00\nSaturday: 08:00 - 16:00",
+                content1:
+                    "Wednesday: 08:00 - 17:00\nThursday: 08:00 - 17:00\nFriday: 08:00 - 17:00\nSaturday: 08:00 - 16:00",
                 subtitle2: "Location",
                 content2: "Seis, Laurinstraße 8",
             },
             verdings: {
                 title: "Verdings",
                 subtitle1: "Opening Hours",
-                content1: "Tuesday: 13:00 - 20:00\nThursday: 08:00 - 16:00\n\n", // NOTE: newlines here for spacing (only creates one newline)
+                content1: "Tuesday: 13:00 - 20:00\nThursday: 08:00 - 16:00\n\n\n", // NOTE: newlines here for spacing (matches the line count of the other location)
                 subtitle2: "Location",
                 content2: "Klausen, Verdings 76",
             },
@@ -147,10 +150,22 @@
             <a href="mailto:{EMAIL}">{EMAIL}</a>
         </div>
         <div class="flex gap-2">
-            <a href="https://www.instagram.com/salon.creativ.bz" class="p-1" aria-label="Instagram">
+            <a
+                href="https://www.instagram.com/salon.creativ.bz"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="p-1"
+                aria-label="Instagram"
+            >
                 <Icon data={instagram} class="size-5" />
             </a>
-            <a href="https://www.facebook.com/SalonCreativVerdings" class="p-1" aria-label="Facebook">
+            <a
+                href="https://www.facebook.com/SalonCreativVerdings"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="p-1"
+                aria-label="Facebook"
+            >
                 <Icon data={facebook} class="size-5" />
             </a>
         </div>
