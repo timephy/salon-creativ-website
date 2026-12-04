@@ -119,18 +119,18 @@
 {#snippet location(location: Location, mapSrc: string)}
     <div class="col">
         <h2>{location.title}</h2>
-        <div class="col !gap-4">
+        <div class="col gap-4!">
             <p class="text-xl font-medium">{location.subtitle1}</p>
             <p>{location.content1}</p>
         </div>
-        <div class="col !gap-4">
+        <div class="col gap-4!">
             <p class="text-xl font-medium">{location.subtitle2}</p>
             <p>{location.content2}</p>
         </div>
         <div class="h-2"></div>
         <iframe
             src={mapSrc}
-            class="h-[200px] w-[300px] max-w-full bg-neutral-300"
+            class="h-50 w-75 max-w-full bg-neutral-300"
             allowfullscreen={false}
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
@@ -141,7 +141,7 @@
 
 {#snippet contact(contact: Contact)}
     <!-- NOTE: reorder for mobile -->
-    <div class="col order-first md:order-none">
+    <div class="col order-first md:order-0">
         <h2>{contact.title}</h2>
         <div class="flex flex-col">
             <a href="tel:{TEL_1.replaceAll(' ', '')}">{TEL_1}</a>

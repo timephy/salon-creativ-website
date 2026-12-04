@@ -166,7 +166,7 @@
 <Seo pageName={content.TITLE} description={content.philosophy.content} />
 
 <!-- MARK: Cover -->
-<div class="relative h-[60vh] min-h-[22rem] bg-neutral-800 bg-cover">
+<div class="relative h-[60vh] min-h-88 bg-neutral-800 bg-cover">
     <div class="absolute inset-0">
         <div class="section flex h-full flex-col justify-center">
             <div class="flex h-full w-full flex-col justify-center">
@@ -178,7 +178,7 @@
                         <ButtonLink href="tel:{TEL_1.replaceAll(' ', '')}" type="light" icon={telephone_fill}>
                             {content.contact_us}
                         </ButtonLink>
-                        <ButtonLink href="mailto:{EMAIL}" type="light" icon={envelope_fill} class="!px-3" />
+                        <ButtonLink href="mailto:{EMAIL}" type="light" icon={envelope_fill} class="px-3!" />
                     </div>
                 </div>
             </div>
@@ -224,7 +224,7 @@
                 <enhanced:img
                     src="#images/services_haircut.jpeg?w=300;600"
                     alt="A haircut in progress"
-                    class="mb-4 aspect-[3/4] object-cover"
+                    class="mb-4 aspect-3/4 object-cover"
                 />
                 <h3>{content.services.subtitles.haircut}</h3>
                 <p class="text-sm sm:text-base">
@@ -235,7 +235,7 @@
                 <enhanced:img
                     src="#images/services_coloration.jpeg?w=300;600"
                     alt="A color palette of hair colors"
-                    class="mb-4 aspect-[3/4] object-cover"
+                    class="mb-4 aspect-3/4 object-cover"
                 />
                 <h3>{content.services.subtitles.coloration}</h3>
                 <p class="text-sm sm:text-base">
@@ -246,7 +246,7 @@
                 <enhanced:img
                     src="#images/services_styling.jpeg?w=300;600"
                     alt="Hair styling in progress"
-                    class="mb-4 aspect-[3/4] object-cover"
+                    class="mb-4 aspect-3/4 object-cover"
                 />
                 <h3>{content.services.subtitles.styling}</h3>
                 <p class="text-sm sm:text-base">
@@ -257,7 +257,7 @@
                 <enhanced:img
                     src="#images/services_makeup.jpeg?w=300;600"
                     alt="Makeup styling in progress"
-                    class="mb-4 aspect-[3/4] object-cover"
+                    class="mb-4 aspect-3/4 object-cover"
                 />
                 <h3>{content.services.subtitles.makeup}</h3>
                 <p class="text-sm sm:text-base">

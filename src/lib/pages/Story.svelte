@@ -52,7 +52,7 @@
 
 <!-- MARK: History 1 -->
 <div class="bg-white">
-    <div class="section stack !gap-20">
+    <div class="section stack gap-20!">
         <div class="two-cols w-full max-w-7xl place-items-center">
             <div class="stack mx-auto max-w-xl">
                 <h1 class="text-center">{content.subtitle}</h1>
@@ -69,7 +69,7 @@
 
 <!-- MARK: History 2 -->
 <div class="bg-cream">
-    <div class="section stack !gap-20">
+    <div class="section stack gap-20!">
         <div class="two-cols w-full max-w-7xl place-items-center">
             <div class="stack mx-auto max-w-xl">
                 <p>{content.content_2}</p>
@@ -92,7 +92,7 @@
 
 <!-- MARK: Quote -->
 <div class="bg-white">
-    <div class="section stack !max-w-4xl !gap-4 !py-24">
+    <div class="section stack max-w-4xl! gap-4! py-24!">
         <h2 class="text-center">{content.quote}</h2>
         <p class="text-right">– Evelyn & Anna</p>
     </div>

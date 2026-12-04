@@ -98,7 +98,7 @@
 
 @layer components {
     .section {
-        @apply mx-auto w-full max-w-[74rem] px-8 py-16 md:px-16;
+        @apply mx-auto w-full max-w-296 px-8 py-16 md:px-16;
     }
     .stack {
         @apply flex flex-col justify-center gap-8;
