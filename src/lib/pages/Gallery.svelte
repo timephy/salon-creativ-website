@@ -27,12 +27,18 @@
     const CONTENT = {
         de: {
             title: "Galerie",
+            description:
+                "Einblicke in unsere Arbeit: Haarschnitte, Colorationen, Stylings, Makeup und Brautstyling von Salon CreAtiv in Südtirol.",
         },
         it: {
             title: "Galeria",
+            description:
+                "Uno sguardo ai nostri lavori: tagli, colorazioni, acconciature, trucco e styling per spose di Salon CreAtiv in Alto Adige.",
         },
         en: {
             title: "Gallery",
+            description:
+                "A look at our work: haircuts, coloring, styling, makeup and bridal styling by Salon CreAtiv in South Tyrol.",
         },
     }
 </script>
@@ -48,7 +54,7 @@
 </script>
 
 <AlternateLinks routes={routes.gallery} />
-<Seo pageName={content.title} description="content.philosophy.content" />
+<Seo pageName={content.title} description={content.description} />
 
 <div class="section stack text-center">
     <h1>{content.title}</h1>
