@@ -1,7 +1,6 @@
 <script lang="ts">
-    import { base } from "$app/paths"
-    import type { Lang } from "$lib/lang"
-    import type { Route } from "$lib/routes"
+    import type { Lang } from "#lib/lang.ts"
+    import { href, type Route } from "#lib/routes.ts"
 
     const {
         routes,
@@ -11,7 +10,7 @@
 </script>
 
 <svelte:head>
-    {#each Object.entries(routes) as [lang, path]}
-        <link rel="alternate" hreflang={lang} href="{base}{path}" />
+    {#each Object.entries(routes) as [lang, path] (lang)}
+        <link rel="alternate" hreflang={lang} href={href(path)} />
     {/each}
 </svelte:head>

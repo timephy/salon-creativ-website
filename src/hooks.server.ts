@@ -1,5 +1,5 @@
-import { detectLang } from "$lib"
-import type { Handle } from "@sveltejs/kit"
+import { detectLang } from "#lib"
+import type { Handle } from "@sveltejs/kit/hooks"
 
 const handleLang: Handle = async ({ event, resolve }) => {
     const LANG = detectLang(event)

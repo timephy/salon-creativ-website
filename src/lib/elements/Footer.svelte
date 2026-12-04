@@ -76,16 +76,16 @@
 </script>
 
 <script lang="ts">
-    import { page } from "$app/stores"
-    import LogoFull from "$lib/components/LogoFull.svelte"
+    import { page } from "$app/state"
+    import LogoFull from "#lib/components/LogoFull.svelte"
 
-    import { detectLang } from "$lib/lang"
+    import { detectLang } from "#lib/lang.ts"
 
     import facebook from "@timephy/tui-icons-svelte/facebook"
     import instagram from "@timephy/tui-icons-svelte/instagram"
     import { Icon } from "svelte-awesome"
 
-    const LANG = $derived(detectLang($page))
+    const LANG = $derived(detectLang(page))
     const content = $derived(CONTENT[LANG])
 </script>
 
@@ -161,8 +161,10 @@
 {/snippet}
 
 <style lang="postcss">
+    @reference "../../app.css";
+
     .col {
-        @apply flex flex-col items-center gap-6 whitespace-pre text-center;
+        @apply flex flex-col items-center gap-6 text-center whitespace-pre;
     }
     a {
         @apply underline underline-offset-2;

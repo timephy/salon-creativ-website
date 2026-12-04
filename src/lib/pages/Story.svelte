@@ -31,12 +31,12 @@
 </script>
 
 <script lang="ts">
-    import { page } from "$app/stores"
-    import { detectLang, routes } from "$lib"
-    import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
-    import Seo from "$lib/elements/Seo.svelte"
+    import { page } from "$app/state"
+    import { detectLang, routes } from "#lib"
+    import AlternateLinks from "#lib/elements/AlternateLinks.svelte"
+    import Seo from "#lib/elements/Seo.svelte"
 
-    const LANG = $derived(detectLang($page))
+    const LANG = $derived(detectLang(page))
     const content = $derived(CONTENT[LANG])
 </script>
 
@@ -59,7 +59,7 @@
                 <p>{content.content_1}</p>
             </div>
             <enhanced:img
-                src="$images/story_1.jpeg?w=384;768"
+                src="#images/story_1.jpeg?w=384;768"
                 alt="The team of Salon CreAtiv, Evelyn and Anna"
                 class="w-96"
             />
@@ -76,12 +76,12 @@
             </div>
             <div class="flex justify-center gap-6 overflow-hidden lg:order-first">
                 <enhanced:img
-                    src="$images/story_2.jpeg?w=200;400"
+                    src="#images/story_2.jpeg?w=200;400"
                     alt="Team member Evelyn styling a woman"
                     class="h-64 w-auto"
                 />
                 <enhanced:img
-                    src="$images/story_3.jpeg?w=200;400"
+                    src="#images/story_3.jpeg?w=200;400"
                     alt="Team member Anna styling a woman"
                     class="h-64 w-auto"
                 />

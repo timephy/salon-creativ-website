@@ -1,15 +1,48 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(".");
 
-@layer base {
-    @font-face {
-        font-family: "Butler";
-        font-style: normal;
-        font-weight: 400;
-        /* font-display: swap; */
-        src: url(/fonts/Butler/Butler_Regular.otf) format("opentype");
+/* --- v3 parity ----------------------------------------------------------- */
+
+/* v3 `future.hoverOnlyWhenSupported` emitted `(hover: hover) and (pointer: fine)`;
+   v4's built-in `hover` only checks `(hover: hover)`. */
+@custom-variant hover {
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            @slot;
+        }
     }
+}
+
+@theme {
+    /* former tailwind.config.js `theme.extend.colors` */
+    --color-cream: rgb(234, 232, 227);
+
+    /* v3 default sans stack (v4.3 changed the default stack) */
+    --font-sans:
+        ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* v3 hex values for the palette entries this site uses (v4 uses oklch) */
+    --color-neutral-200: #e5e5e5;
+    --color-neutral-300: #d4d4d4;
+    --color-neutral-400: #a3a3a3;
+    --color-neutral-800: #262626;
+
+    /* v3 breakpoints were px, v4 uses rem */
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+    --breakpoint-2xl: 1536px;
+}
+
+/* ------------------------------------------------------------------------- */
+
+@font-face {
+    font-family: "Butler";
+    font-style: normal;
+    font-weight: 400;
+    /* font-display: swap; */
+    src: url(/fonts/Butler/Butler_Regular.otf) format("opentype");
 }
 
 @layer base {
@@ -81,17 +114,15 @@
     }
 }
 
-@layer utilities {
-    .scrollbar-hide {
-        /* IE and Edge */
-        -ms-overflow-style: none;
+@utility scrollbar-hide {
+    /* IE and Edge */
+    -ms-overflow-style: none;
 
-        /* Firefox */
-        scrollbar-width: none;
+    /* Firefox */
+    scrollbar-width: none;
 
-        /* Safari and Chrome */
-        &::-webkit-scrollbar {
-            display: none;
-        }
+    /* Safari and Chrome */
+    &::-webkit-scrollbar {
+        display: none;
     }
 }

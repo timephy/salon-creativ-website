@@ -1,8 +1,8 @@
 <script lang="ts" module>
-    import type { Picture } from "vite-imagetools"
+    import type { Picture } from "@sveltejs/enhanced-img"
 
     export const galleryImagesSmall: Picture[] = (() => {
-        const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+        const images = import.meta.glob("#images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
@@ -12,7 +12,7 @@
         return Object.values(images).map((img) => img.default)
     })()
     export const galleryImagesLarge: Picture[] = (() => {
-        const images = import.meta.glob("$images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
+        const images = import.meta.glob("#images/gallery/**/*.{avif,gif,heif,jpeg,jpg,png,tiff,webp,svg}", {
             eager: true,
             query: {
                 enhanced: true,
@@ -38,23 +38,23 @@
 </script>
 
 <script lang="ts">
-    import { page } from "$app/stores"
-    import { detectLang, routes } from "$lib"
-    import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
-    import Seo from "$lib/elements/Seo.svelte"
+    import { page } from "$app/state"
+    import { detectLang, routes } from "#lib"
+    import AlternateLinks from "#lib/elements/AlternateLinks.svelte"
+    import Seo from "#lib/elements/Seo.svelte"
 
-    const LANG = $derived(detectLang($page))
+    const LANG = $derived(detectLang(page))
     const content = $derived(CONTENT[LANG])
 </script>
 
 <AlternateLinks routes={routes.gallery} />
-<Seo pageName={content.title} description={"content.philosophy.content"} />
+<Seo pageName={content.title} description="content.philosophy.content" />
 
 <div class="section stack text-center">
     <h1>{content.title}</h1>
 
     <div class="columns-1 gap-6 md:columns-2 lg:columns-3 [&>picture:not(:first-child)>img]:mt-6">
-        {#each galleryImagesLarge as src}
+        {#each galleryImagesLarge as src (src.img.src)}
             <enhanced:img {src} alt="" />
         {/each}
     </div>

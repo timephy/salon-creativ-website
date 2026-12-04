@@ -148,19 +148,18 @@
 </script>
 
 <script lang="ts">
-    import { base } from "$app/paths"
-    import { page } from "$app/stores"
-    import { detectLang, routes } from "$lib"
-    import ButtonLink from "$lib/components/ButtonLink.svelte"
-    import LogoText from "$lib/components/LogoText.svelte"
-    import AlternateLinks from "$lib/elements/AlternateLinks.svelte"
-    import { EMAIL, TEL_1 } from "$lib/elements/Footer.svelte"
-    import Seo from "$lib/elements/Seo.svelte"
+    import { page } from "$app/state"
+    import { detectLang, href, routes } from "#lib"
+    import ButtonLink from "#lib/components/ButtonLink.svelte"
+    import LogoText from "#lib/components/LogoText.svelte"
+    import AlternateLinks from "#lib/elements/AlternateLinks.svelte"
+    import { EMAIL, TEL_1 } from "#lib/elements/Footer.svelte"
+    import Seo from "#lib/elements/Seo.svelte"
     import envelope_fill from "@timephy/tui-icons-svelte/envelope_fill"
     import telephone_fill from "@timephy/tui-icons-svelte/telephone_fill"
     import { galleryImagesSmall } from "./Gallery.svelte"
 
-    const LANG = $derived(detectLang($page))
+    const LANG = $derived(detectLang(page))
     const content = $derived(CONTENT[LANG])
 </script>
 
@@ -188,7 +187,7 @@
     </div>
     <!-- NOTE: These formats make the image have less 'blocks' (avif is bad) -->
     <enhanced:img
-        src="$images/cover.jpeg?w=500;1000;1500;2000&format=webp;jpg"
+        src="#images/cover.jpeg?w=500;1000;1500;2000&format=webp;jpg"
         alt="A woman hairstyle in black and white"
         class="h-full w-full object-cover"
     />
@@ -201,12 +200,12 @@
             <div class="stack mx-auto items-center">
                 <h1 class="text-center">{content.philosophy.title}</h1>
                 <p class="article">{content.philosophy.content}</p>
-                <ButtonLink type="transparent" href="{base}{routes.story[LANG]}">
+                <ButtonLink type="transparent" href={href(routes.story[LANG])}>
                     {content.philosophy.history_button}
                 </ButtonLink>
             </div>
             <enhanced:img
-                src="$images/our-philisophy.jpeg?w=384;768"
+                src="#images/our-philisophy.jpeg?w=384;768"
                 alt="The team of salon CreAtiv, Evelyn and Anna"
                 class="w-96"
             />
@@ -224,7 +223,7 @@
         <div class="grid grid-cols-2 items-start gap-4 sm:gap-8 md:grid-cols-4">
             <div class="stack grow gap-2 text-center">
                 <enhanced:img
-                    src="$images/services_haircut.jpeg?w=300;600"
+                    src="#images/services_haircut.jpeg?w=300;600"
                     alt="A haircut in progress"
                     class="mb-4 aspect-[3/4] object-cover"
                 />
@@ -235,7 +234,7 @@
             </div>
             <div class="stack grow gap-2 text-center">
                 <enhanced:img
-                    src="$images/services_coloration.jpeg?w=300;600"
+                    src="#images/services_coloration.jpeg?w=300;600"
                     alt="A color palette of hair colors"
                     class="mb-4 aspect-[3/4] object-cover"
                 />
@@ -246,7 +245,7 @@
             </div>
             <div class="stack grow gap-2 text-center">
                 <enhanced:img
-                    src="$images/services_styling.jpeg?w=300;600"
+                    src="#images/services_styling.jpeg?w=300;600"
                     alt="Hair styling in progress"
                     class="mb-4 aspect-[3/4] object-cover"
                 />
@@ -257,7 +256,7 @@
             </div>
             <div class="stack grow gap-2 text-center">
                 <enhanced:img
-                    src="$images/services_makeup.jpeg?w=300;600"
+                    src="#images/services_makeup.jpeg?w=300;600"
                     alt="Makeup styling in progress"
                     class="mb-4 aspect-[3/4] object-cover"
                 />
@@ -269,7 +268,7 @@
         </div>
         <div class="three-cols place-items-center">
             <enhanced:img
-                src="$images/wedding_1.jpeg?w=288;576"
+                src="#images/wedding_1.jpeg?w=288;576"
                 alt="The hairstyle of a woman in a wedding dress from the back"
                 class="max-w-72"
             />
@@ -278,7 +277,7 @@
                 <p class="article">{content.services.weddings.content}</p>
             </div>
             <enhanced:img
-                src="$images/wedding_2.jpeg?w=288;576"
+                src="#images/wedding_2.jpeg?w=288;576"
                 alt="The hairstyle of a woman in a wedding dress from the side"
                 class="max-w-72"
             />
@@ -302,12 +301,12 @@
             </div>
             <div class="flex items-center justify-center gap-4 lg:order-first lg:justify-normal lg:overflow-hidden">
                 <enhanced:img
-                    src="$images/biosthetique+eifelturm.jpg?w=192;384"
+                    src="#images/biosthetique+eifelturm.jpg?w=192;384"
                     alt="The logo of La Biosthétique"
                     class="h-48 w-auto"
                 />
                 <enhanced:img
-                    src="$images/biosthetique_2.png?w=192;384"
+                    src="#images/biosthetique_2.png?w=192;384"
                     alt="A product of Biosthétique"
                     class="h-48 w-auto"
                 />
@@ -321,12 +320,12 @@
             </div>
             <div class="flex items-center justify-center gap-4 lg:justify-normal lg:overflow-hidden">
                 <enhanced:img
-                    src="$images/naturalmente.png?w=192;384"
+                    src="#images/naturalmente.png?w=192;384"
                     alt="The logo of Naturalmente"
                     class="h-48 w-auto"
                 />
                 <enhanced:img
-                    src="$images/naturalmente_2.jpg?w=192;384"
+                    src="#images/naturalmente_2.jpg?w=192;384"
                     alt="Two products of Naturalmente"
                     class="h-48 w-auto"
                 />
@@ -339,12 +338,12 @@
     <div
         class="scrollbar-hide flex h-72 w-full snap-x snap-mandatory items-center gap-8 overflow-x-scroll overscroll-x-contain px-8 md:px-16"
     >
-        {#each Object.values(galleryImagesSmall) as src}
+        {#each Object.values(galleryImagesSmall) as src (src.img.src)}
             <!-- NOTE: w-full to grow to full width, max-w to show images beside on mobile, max-h to not grow past parent -->
             <enhanced:img {src} alt="" class="max-h-full w-full max-w-[85%] snap-center" />
         {/each}
     </div>
-    <ButtonLink type="transparent" href="{base}{routes.gallery[LANG]}">
+    <ButtonLink type="transparent" href={href(routes.gallery[LANG])}>
         {content.gallery_button}
     </ButtonLink>
 </div>

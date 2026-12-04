@@ -19,12 +19,12 @@
 </script>
 
 <script lang="ts">
-    import { base } from "$app/paths"
-    import { page } from "$app/stores"
-    import { detectLang } from "$lib"
-    import ButtonLink from "$lib/components/ButtonLink.svelte"
+    import { resolve } from "$app/paths"
+    import { page } from "$app/state"
+    import { detectLang } from "#lib"
+    import ButtonLink from "#lib/components/ButtonLink.svelte"
 
-    const LANG = $derived(detectLang($page))
+    const LANG = $derived(detectLang(page))
     const content = $derived(CONTENT[LANG])
 </script>
 
@@ -33,5 +33,5 @@
         <h1>{content.title}</h1>
         <p class="text-xl">{content.subtitle}</p>
     </div>
-    <ButtonLink type="transparent" href="{base}/">{content.home}</ButtonLink>
+    <ButtonLink type="transparent" href={resolve("")}>{content.home}</ButtonLink>
 </div>

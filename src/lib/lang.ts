@@ -1,4 +1,4 @@
-import { base } from "$app/paths"
+import { resolve } from "$app/paths"
 
 export type Lang = "de" | "it" | "en"
 
@@ -7,8 +7,9 @@ export type Lang = "de" | "it" | "en"
  *
  * Argument can be either a `Page` or a `Request` event object.
  */
-export function detectLang(page: { url: URL }): Lang {
-    const pathname = page.url.pathname.replace(base, "")
+export function detectLang(page: { url: { pathname: string } }): Lang {
+    // strip the base path (`resolve("")` is `${base}/`), keeping the leading slash
+    const pathname = "/" + page.url.pathname.slice(resolve("").length)
 
     const result = (() => {
         if (pathname === "/de" || pathname.startsWith("/de/")) return "de"

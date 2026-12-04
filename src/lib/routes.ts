@@ -1,7 +1,8 @@
-import { base } from "$app/paths"
-import type { Lang } from "$lib"
+import { resolve } from "$app/paths"
+import type { Page } from "$app/state"
+import type { Path } from "$app/types"
+import type { Lang } from "#lib"
 import type { LayoutRouteId } from "../routes/$types"
-import type { Page } from "@sveltejs/kit"
 
 type InferRoutes<R> = R extends `/(languages)${infer T}` ? T : R extends "/" ? R : never
 export type Route = InferRoutes<LayoutRouteId>
@@ -26,8 +27,13 @@ export const routes = {
     } satisfies Record<Lang, Route>,
 }
 
+/** Base-path-aware href for a `Route` (e.g. `/en/story` -> `${base}/en/story`). */
+export function href(route: Route): string {
+    return resolve(route.slice(1) as Path)
+}
+
 export function detectRoute(page: Page): keyof typeof routes {
-    const pathname = page.url.pathname.replace(base, "")
+    const pathname = "/" + page.url.pathname.slice(resolve("").length)
 
     const result = (() => {
         for (const [route, langToPath] of Object.entries(routes)) {
