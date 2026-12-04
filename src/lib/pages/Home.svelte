@@ -2,11 +2,11 @@
     const CONTENT = {
         de: {
             TITLE: "Haar und Makeup in Südtirol",
-            slogan: "Dein Haar und Makeup Salon in Südtirol",
+            slogan: "Dein Haar- und Makeup-Salon in Südtirol",
             philosophy: {
                 title: "Unsere Philosophie",
                 content:
-                    "Wir, Evelyn und Anna bilden gemeinsam das Team Salon CreAtiv und glauben fest daran, dass Styling und ein individueller Look, die eigene Persönlichkeit erheblich stärken können. Genau das lieben wir an unserer Arbeit.\n\nMit unserem handwerklichen Know-how, langjähriger Erfahrung und frischen Ideen verwirklichen wir deine Vorstellungen.\n\nWir freuen uns, wenn du nach deinem Besuch ein Stück glücklicher die Welt betrittst.",
+                    "Wir, Evelyn und Anna, bilden gemeinsam das Team Salon CreAtiv und glauben fest daran, dass Styling und ein individueller Look die eigene Persönlichkeit erheblich stärken können. Genau das lieben wir an unserer Arbeit.\n\nMit unserem handwerklichen Know-how, langjähriger Erfahrung und frischen Ideen verwirklichen wir deine Vorstellungen.\n\nWir freuen uns, wenn du nach deinem Besuch ein Stück glücklicher die Welt betrittst.",
                 history_button: "Unsere Geschichte",
             },
             products: {
@@ -16,7 +16,7 @@
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
                     content:
-                        "1948 gründete der Wissenschaftler Marcel Contier La Biosthétique Paris. Sein Ziel: Für jede individuelle Haut und jedes Haar die perfekte Pflege zu finden. Es steckt schon in dem Namen, den er seiner Firma gab: Bios und Ästhetik, Leben und Schönheit.\nDas heißt in der täglichen Arbeit: Beste natürliche Inhaltsstoffe für beste Produkte, perfektes Handwerk und die Konzetration auf das Wichtigste: den Menschen.",
+                        "1948 gründete der Wissenschaftler Marcel Contier La Biosthétique Paris. Sein Ziel: Für jede individuelle Haut und jedes Haar die perfekte Pflege zu finden. Es steckt schon in dem Namen, den er seiner Firma gab: Bios und Ästhetik, Leben und Schönheit.\nDas heißt in der täglichen Arbeit: Beste natürliche Inhaltsstoffe für beste Produkte, perfektes Handwerk und die Konzentration auf das Wichtigste: den Menschen.",
                 },
                 section_2: {
                     title: "Naturalmente",
@@ -36,7 +36,7 @@
                     styling: "STYLING",
                     styling_desc: "Wir stylen Haare für jeden Anlass. Ob Hochzeit oder Alltag.",
                     makeup: "MAKEUP",
-                    makeup_desc: "Wir kreieren Altagslooks, sowie Looks für besondere Anlässe.",
+                    makeup_desc: "Wir kreieren Alltagslooks sowie Looks für besondere Anlässe.",
                 },
                 weddings: {
                     title: "Hochzeiten",
@@ -51,29 +51,29 @@
             TITLE: "Capelli e Trucco in Alto Adige",
             slogan: "Il tuo salone di capelli e trucco in Alto Adige",
             philosophy: {
-                title: "Nostra Filosofia",
+                title: "La Nostra Filosofia",
                 content:
-                    "Noi, Evelyn e Anna siamo il team Salon CreAtiv e crediamo fermamente che lo styling e il look individuale possano rafforzare la propria personalitá. È questo che amiamo del nostro lavoro.\n\nCon il nostro know-how artigianale, l'esperienza e l'idee nuove realizziamo le vostre idee.\n\nSaremo felici se dopo la nostra visita enterete un po piú felici nel mondo.",
+                    "Noi, Evelyn e Anna, siamo il team Salon CreAtiv e crediamo fermamente che lo styling e il look individuale possano rafforzare la propria personalità. È questo che amiamo del nostro lavoro.\n\nCon il nostro know-how artigianale, l'esperienza e le idee nuove realizziamo le vostre idee.\n\nSaremo felici se dopo la vostra visita uscirete un po' più felici.",
                 history_button: "La Nostra Storia",
             },
             products: {
-                title: "Nostri Prodotti",
+                title: "I Nostri Prodotti",
                 subtitle: "Utilizziamo questi prodotti per il benessere della tua pelle e dei tuoi capelli.",
                 section_1: {
                     title: "La Biosthétique",
                     subtitle: "THE CULTURE OF TOTAL BEAUTY",
                     content:
-                        "Nel 1948, lo scienziato Marcel Contier fondò La Biosthétique a Parigi. Il suo obiettivo: trovare la cura perfetta per ogni tipo di pelle e di ogni tipo di capello. È già nel nome che ha dato alla sua azienda: Biologia ed Estetica, Vita e Bellezza.\nQuesto significa nel lavoro quotidiano: i migliori ingredenti naturali per i migliori prodotti, l´artigiananto perfetto e la concentrazione su ciò che è più importante: le persone.",
+                        "Nel 1948, lo scienziato Marcel Contier fondò La Biosthétique a Parigi. Il suo obiettivo: trovare la cura perfetta per ogni tipo di pelle e per ogni tipo di capello. È già nel nome che ha dato alla sua azienda: Biologia ed Estetica, Vita e Bellezza.\nQuesto significa nel lavoro quotidiano: i migliori ingredienti naturali per i migliori prodotti, l'artigianato perfetto e la concentrazione su ciò che è più importante: le persone.",
                 },
                 section_2: {
                     title: "Naturalmente",
-                    subtitle: "RIVOLUZIAMO INSIEME LA BELLEZZA NATURALE",
+                    subtitle: "RIVOLUZIONIAMO INSIEME LA BELLEZZA NATURALE",
                     content:
-                        "I prodotto di Naturalmente si basano su sostanze vegetali rinnovabili e sostenibili coltivate in Toscana. Sono privi di sperimentazione animale e sono realizzati senza siliconi, SLES e parabeni.",
+                        "I prodotti di Naturalmente si basano su sostanze vegetali rinnovabili e sostenibili coltivate in Toscana. Sono privi di sperimentazione animale e sono realizzati senza siliconi, SLES e parabeni.",
                 },
             },
             services: {
-                title: "Nostri Servizi",
+                title: "I Nostri Servizi",
                 subtitle: "Offriamo questi servizi e li adattiamo alle vostre esigenze.",
                 subtitles: {
                     haircut: "HAIRCUT",
@@ -83,14 +83,14 @@
                         "Ci occupiamo di colorazione dei capelli, dai colpi di sole alle tinture complete.",
                     styling: "STYLING",
                     styling_desc:
-                        "Creiamo acconciature e piege per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
+                        "Creiamo acconciature e pieghe per ogni occasione, che si tratti di matrimoni o eventi quotidiani.",
                     makeup: "MAKEUP",
-                    makeup_desc: "Realizziamo makeup per ogni occasione, dai  matrimoni alla routine quotidiana.",
+                    makeup_desc: "Realizziamo makeup per ogni occasione, dai matrimoni alla routine quotidiana.",
                 },
                 weddings: {
                     title: "Matrimoni",
                     content:
-                        "Sia per matrimoni che per altre occasioni, saremo felici di far parte del tuo giorno speciale. Sulla base dei tuoi desideri personali, sottolineeremo la tua bellezza naturale. Che tu preferisci un trucco straordinariamente bello, un'acconciatura raccolta o onde leggere, ti offriamo un pacchetto completo.\n\nCome parrucchiere e truccatore mobile, possiamo venire anche a casa tua o in hotel per il tuo momento di benessere privato.",
+                        "Sia per matrimoni che per altre occasioni, saremo felici di far parte del tuo giorno speciale. Sulla base dei tuoi desideri personali, sottolineeremo la tua bellezza naturale. Che tu preferisca un trucco straordinariamente bello, un'acconciatura raccolta o onde leggere, ti offriamo un pacchetto completo.\n\nCome parrucchiere e truccatore mobile, possiamo venire anche a casa tua o in hotel per il tuo momento di benessere privato.",
                 },
             },
             gallery_button: "Alla Galleria",
@@ -102,7 +102,7 @@
             philosophy: {
                 title: "Our Philosophy",
                 content:
-                    "We, Evelyn and Anna, form the team at Salon CreAtiv and firmly believe that styling and an individual look can significantly enhance one's personality. This is exactly what we love about our work.\n\nWith our craftsmanship, years of experience, and fresh ideas, we bring your visions to life.\n\nWe look forward to see you leave our salon after your visit.",
+                    "We, Evelyn and Anna, form the team at Salon CreAtiv and firmly believe that styling and an individual look can significantly enhance one's personality. This is exactly what we love about our work.\n\nWith our craftsmanship, years of experience, and fresh ideas, we bring your visions to life.\n\nWe look forward to seeing you leave our salon a little happier after your visit.",
                 history_button: "Our history",
             },
             products: {
@@ -132,13 +132,12 @@
                     styling: "STYLING",
                     styling_desc: "We create hairstyles for any occasion, from weddings to everyday looks.",
                     makeup: "MAKEUP",
-                    makeup_desc:
-                        "We are specialize in makeup for every occasion, whether it's a wedding or a daily look.",
+                    makeup_desc: "We specialize in makeup for every occasion, whether it's a wedding or a daily look.",
                 },
                 weddings: {
                     title: "Weddings",
                     content:
-                        "Whether it's for a wedding or other special occasions, we are delighted to be a part of your special day. Tailored to your individual wishes, we accentuate your natural beauty. Whether with an exceptionally beautiful makeup, a bun, or soft waves, we offer you an all-inclusive package.\n\nAs a mobile hairdresser & makeup artist, we can also come to your home or hotel for your very own private wellness moment.",
+                        "Whether it's for a wedding or other special occasions, we are delighted to be a part of your special day. Tailored to your individual wishes, we accentuate your natural beauty. Whether with exceptionally beautiful makeup, a bun, or soft waves, we offer you an all-inclusive package.\n\nAs a mobile hairdresser & makeup artist, we can also come to your home or hotel for your very own private wellness moment.",
                 },
             },
             gallery_button: "To the gallery",
@@ -188,7 +187,7 @@
     <!-- NOTE: These formats make the image have less 'blocks' (avif is bad) -->
     <enhanced:img
         src="#images/cover.jpeg?w=500;1000;1500;2000&format=webp;jpg"
-        alt="A woman hairstyle in black and white"
+        alt="A woman's hairstyle in black and white"
         class="h-full w-full object-cover"
     />
 </div>
@@ -206,7 +205,7 @@
             </div>
             <enhanced:img
                 src="#images/our-philisophy.jpeg?w=384;768"
-                alt="The team of salon CreAtiv, Evelyn and Anna"
+                alt="The team of Salon CreAtiv, Evelyn and Anna"
                 class="w-96"
             />
         </div>
@@ -307,7 +306,7 @@
                 />
                 <enhanced:img
                     src="#images/biosthetique_2.png?w=192;384"
-                    alt="A product of Biosthétique"
+                    alt="A product of La Biosthétique"
                     class="h-48 w-auto"
                 />
             </div>

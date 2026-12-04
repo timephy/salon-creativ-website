@@ -14,7 +14,7 @@
         de: {
             seis: {
                 title: "Seis",
-                subtitle1: "Öffungszeiten",
+                subtitle1: "Öffnungszeiten",
                 content1:
                     "Mittwoch: 08:00 - 17:00\nDonnerstag: 08:00 - 17:00\nFreitag: 08:00 - 17:00\nSamstag: 08:00 - 16:00",
                 subtitle2: "Standort",
@@ -22,7 +22,7 @@
             },
             verdings: {
                 title: "Verdings",
-                subtitle1: "Öffungszeiten",
+                subtitle1: "Öffnungszeiten",
                 content1: "Dienstag: 13:00 - 20:00\nDonnerstag: 08:00 - 16:00\n\n\n", // NOTE: newlines here for spacing (matches the line count of the other location)
                 subtitle2: "Standort",
                 content2: "Klausen, Verdings 76",

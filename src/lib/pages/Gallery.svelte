@@ -31,7 +31,7 @@
                 "Einblicke in unsere Arbeit: Haarschnitte, Colorationen, Stylings, Makeup und Brautstyling von Salon CreAtiv in Südtirol.",
         },
         it: {
-            title: "Galeria",
+            title: "Galleria",
             description:
                 "Uno sguardo ai nostri lavori: tagli, colorazioni, acconciature, trucco e styling per spose di Salon CreAtiv in Alto Adige.",
         },
